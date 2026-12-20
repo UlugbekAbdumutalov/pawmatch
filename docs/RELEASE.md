@@ -13,8 +13,8 @@
 | Public live test URL | PENDING Cloudflare account sign-in; isolated deployment rehearsal, dry-run and narrow public smoke passed locally |
 | Public GitHub repository | Public source published: https://github.com/UlugbekAbdumutalov/pawmatch |
 | Public Kaggle notebook | PENDING Kaggle account authorization and public notebook publication; complete upload kit and offline dependency wheels ready |
-| YouTube URL | PENDING YouTube account connection and upload; final narrated MP4 completed |
+| YouTube URL | Published unlisted on YouTube; anonymous metadata verified: (unlisted URL retained in the owner submission copy) |
 | Human review, device and hosted cost evidence | PENDING |
 | Submission status | PENDING owner rule acceptance, final writeup review and direct submission |
 
-Internal submission target in brief: 24 February 2027. Organizer announcement confirms team/entry cutoff 21 February and final 28 February 2027 at 23:59 UTC. Recheck both authoritative tabs and organizer announcements. Keep required links alive through actual judging completion, estimated 30 April and potentially later. The GitHub repository is public and an anonymous checkout builds successfully. The live Cloudflare, Kaggle and YouTube links are pending account authorization. Do not change PENDING markers until verified. Release check deliberately fails while these remain.
+Internal submission target in brief: 24 February 2027. Organizer announcement confirms team/entry cutoff 21 February and final 28 February 2027 at 23:59 UTC. Recheck both authoritative tabs and organizer announcements. Keep required links alive through actual judging completion, estimated 30 April and potentially later. The GitHub repository is public and an anonymous checkout builds successfully. The unlisted YouTube walkthrough is published and accessible to judges by its link. Cloudflare and Kaggle links remain pending account authorization. Do not change PENDING markers until verified. Release check deliberately fails while these remain.

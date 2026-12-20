@@ -1,6 +1,6 @@
 # YouTube walkthrough publication
 
-Upload the finished `demo-final.mp4` (99.48 seconds) and optional `demo-final.srt` subtitle file. The real footage is captioned and includes locally synthesized English narration. The intended audience is competition judges and adult/general pet owners. Choose unlisted or public visibility so reviewers can access the link without sign-in. The title and description below are ready for publication once the channel is connected.
+The finished `demo-final.mp4` has been uploaded unlisted and its title and channel verified through the anonymous YouTube metadata endpoint. Watch: (unlisted URL retained in the owner submission copy). The file runs 99.48 seconds; an optional `demo-final.srt` subtitle file is included locally. The real footage is captioned and includes locally synthesized English narration. The intended audience is competition judges and adult/general pet owners. Choose unlisted or public visibility so reviewers can access the link without sign-in. The title and description below describe the approved upload. Publishing used zero credits and disclosed the synthesized narration.
 
 **Title:** PawMatch — The Birthday Post | PetFinder.my AI Fur Good
 

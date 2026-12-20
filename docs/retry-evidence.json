@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "beforeRetry": 1,
+  "afterRetry": 1,
+  "grossSen": 2000,
+  "lostResponse": "server success response deliberately aborted; page reloaded and resumed the existing intent"
+}

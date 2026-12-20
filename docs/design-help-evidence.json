@@ -1,0 +1,32 @@
+[
+  {
+    "route": "/how",
+    "heading": "How PawMatch works.",
+    "overflow": false
+  },
+  {
+    "route": "/privacy",
+    "heading": "The photo stays with you.",
+    "overflow": false
+  },
+  {
+    "route": "/methods",
+    "heading": "How the matching works.",
+    "overflow": false
+  },
+  {
+    "route": "/credits",
+    "heading": "Photo credits.",
+    "overflow": false
+  },
+  {
+    "route": "/costs",
+    "heading": "How gifts add up.",
+    "overflow": false
+  },
+  {
+    "route": "/example",
+    "heading": "Milo turns 4.",
+    "overflow": false
+  }
+]

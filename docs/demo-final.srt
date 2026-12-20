@@ -1,0 +1,39 @@
+1
+00:00:00,350 --> 00:00:04,985
+PawMatch turns Milo’s birthday into a shared postcard for a shelter care fund.
+
+2
+00:00:07,500 --> 00:00:12,775
+Nur adds Milo’s details and a photo. Matching happens privately on her device.
+
+3
+00:00:13,900 --> 00:00:22,735
+A small visual model suggests three cats. Nur chooses Kaya, reviews the postcard, and confirms Rain Tree House’s shared cat care fund.
+
+4
+00:00:25,400 --> 00:00:32,930
+The new card starts at zero. Nur copies one invitation link, and a friend opens the same postcard in a separate browser.
+
+5
+00:00:36,000 --> 00:00:43,540
+The friend selects twenty ringgit and a sardine stamp. Confirmation adds one simulated gift. No one is charged.
+
+6
+00:00:47,000 --> 00:00:54,055
+A second friend chooses ten ringgit and a sunny window. The postcard now has two stamps and thirty ringgit in demo gifts.
+
+7
+00:01:01,000 --> 00:01:12,204
+Nur returns to the card and both stamps persist. She saves a real postcard. Estimated fees are two ringgit ninety, leaving twenty-seven ringgit ten. No money moves.
+
+8
+00:01:16,000 --> 00:01:27,107
+Our historical study retained more than ten thousand profiles. On held-out data, visual ranking improved by seventeen percent over color matching. Giving behavior remains unmeasured.
+
+9
+00:01:28,100 --> 00:01:33,260
+In the illustrative monthly case, eight hundred ringgit gross leaves seven hundred thirty-six before hosting.
+
+10
+00:01:34,200 --> 00:01:38,959
+One birthday, one shared card, one shelter fund. PawMatch.

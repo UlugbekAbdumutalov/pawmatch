@@ -1,0 +1,238 @@
+{
+  "count": 12,
+  "minExactCos": 0.9999999999977185,
+  "minDecodedCos": 0.9844725662885003,
+  "meanTop3Overlap": 2.9166666666666665,
+  "maxScoreDiff": 0.013010585699652744,
+  "meanWarmMs": 26.483333333332364,
+  "results": [
+    {
+      "id": "cat-01",
+      "exactCos": 0.9999999999978305,
+      "decodedCos": 0.9941100300458823,
+      "overlap": 3,
+      "maxDiff": 0.007709776880355124,
+      "coldMs": 979.3999999999651,
+      "warmMs": 24.400000000023283,
+      "expected": [
+        "cat-07",
+        "cat-13",
+        "cat-11"
+      ],
+      "actual": [
+        "cat-07",
+        "cat-13",
+        "cat-11"
+      ]
+    },
+    {
+      "id": "cat-02",
+      "exactCos": 0.999999999998501,
+      "decodedCos": 0.99325473486687,
+      "overlap": 3,
+      "maxDiff": 0.008832848714395491,
+      "coldMs": 321.79999999998836,
+      "warmMs": 22.5,
+      "expected": [
+        "cat-01",
+        "cat-13",
+        "cat-07"
+      ],
+      "actual": [
+        "cat-01",
+        "cat-13",
+        "cat-07"
+      ]
+    },
+    {
+      "id": "cat-04",
+      "exactCos": 0.9999999999981961,
+      "decodedCos": 0.9966156331179066,
+      "overlap": 3,
+      "maxDiff": 0.004310282782227004,
+      "coldMs": 329.70000000001164,
+      "warmMs": 22.900000000023283,
+      "expected": [
+        "cat-07",
+        "cat-03",
+        "cat-09"
+      ],
+      "actual": [
+        "cat-07",
+        "cat-03",
+        "cat-09"
+      ]
+    },
+    {
+      "id": "cat-05",
+      "exactCos": 0.9999999999981339,
+      "decodedCos": 0.9919062967545712,
+      "overlap": 3,
+      "maxDiff": 0.00951828900553675,
+      "coldMs": 385.5999999999767,
+      "warmMs": 24,
+      "expected": [
+        "cat-11",
+        "cat-01",
+        "cat-07"
+      ],
+      "actual": [
+        "cat-11",
+        "cat-01",
+        "cat-07"
+      ]
+    },
+    {
+      "id": "cat-07",
+      "exactCos": 0.9999999999987619,
+      "decodedCos": 0.9974570241060418,
+      "overlap": 3,
+      "maxDiff": 0.006071014263185459,
+      "coldMs": 357.3999999999651,
+      "warmMs": 30.399999999965075,
+      "expected": [
+        "cat-13",
+        "cat-01",
+        "cat-04"
+      ],
+      "actual": [
+        "cat-13",
+        "cat-01",
+        "cat-04"
+      ]
+    },
+    {
+      "id": "cat-09",
+      "exactCos": 0.9999999999981006,
+      "decodedCos": 0.9945073897344907,
+      "overlap": 3,
+      "maxDiff": 0.006600674365481063,
+      "coldMs": 358.19999999995343,
+      "warmMs": 31.599999999976717,
+      "expected": [
+        "cat-10",
+        "cat-03",
+        "cat-04"
+      ],
+      "actual": [
+        "cat-10",
+        "cat-03",
+        "cat-04"
+      ]
+    },
+    {
+      "id": "dog-01",
+      "exactCos": 0.9999999999985187,
+      "decodedCos": 0.9930205712962548,
+      "overlap": 3,
+      "maxDiff": 0.004399568549576516,
+      "coldMs": 361.5,
+      "warmMs": 25.20000000001164,
+      "expected": [
+        "dog-04",
+        "dog-03",
+        "dog-12"
+      ],
+      "actual": [
+        "dog-04",
+        "dog-03",
+        "dog-12"
+      ]
+    },
+    {
+      "id": "dog-02",
+      "exactCos": 0.9999999999978422,
+      "decodedCos": 0.9981037827902103,
+      "overlap": 3,
+      "maxDiff": 0.0046433707599309315,
+      "coldMs": 366.79999999998836,
+      "warmMs": 26.79999999998836,
+      "expected": [
+        "dog-13",
+        "dog-12",
+        "dog-04"
+      ],
+      "actual": [
+        "dog-13",
+        "dog-04",
+        "dog-12"
+      ]
+    },
+    {
+      "id": "dog-04",
+      "exactCos": 0.9999999999987617,
+      "decodedCos": 0.9945863006143355,
+      "overlap": 3,
+      "maxDiff": 0.005716475521866493,
+      "coldMs": 356.5999999999767,
+      "warmMs": 27.29999999998836,
+      "expected": [
+        "dog-03",
+        "dog-01",
+        "dog-07"
+      ],
+      "actual": [
+        "dog-03",
+        "dog-01",
+        "dog-07"
+      ]
+    },
+    {
+      "id": "dog-05",
+      "exactCos": 0.9999999999980542,
+      "decodedCos": 0.9877142380053396,
+      "overlap": 3,
+      "maxDiff": 0.013010585699652744,
+      "coldMs": 379.70000000001164,
+      "warmMs": 30,
+      "expected": [
+        "dog-07",
+        "dog-11",
+        "dog-13"
+      ],
+      "actual": [
+        "dog-07",
+        "dog-11",
+        "dog-13"
+      ]
+    },
+    {
+      "id": "dog-07",
+      "exactCos": 0.9999999999977185,
+      "decodedCos": 0.9844725662885003,
+      "overlap": 3,
+      "maxDiff": 0.006582285042268876,
+      "coldMs": 367.29999999998836,
+      "warmMs": 29.300000000046566,
+      "expected": [
+        "dog-05",
+        "dog-04",
+        "dog-01"
+      ],
+      "actual": [
+        "dog-05",
+        "dog-04",
+        "dog-01"
+      ]
+    },
+    {
+      "id": "dog-10",
+      "exactCos": 0.9999999999987141,
+      "decodedCos": 0.9948579840442623,
+      "overlap": 2,
+      "maxDiff": 0.005812134920217926,
+      "coldMs": 357.0999999999767,
+      "warmMs": 23.399999999965075,
+      "expected": [
+        "dog-13",
+        "dog-09",
+        "dog-03"
+      ],
+      "actual": [
+        "dog-13",
+        "dog-09",
+        "dog-01"
+      ]
+    }
+  ]
+}

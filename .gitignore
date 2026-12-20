@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+.wrangler/
+dist/
+__pycache__/
+.ipynb_checkpoints/
+*.sqlite*
+.env
+.dev.vars
+ml/cache/
+test-results/
+
+work/

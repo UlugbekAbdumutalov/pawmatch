@@ -1,0 +1,243 @@
+{
+  "environment": "Edge desktop headless, viewport mobile emulation; local Workers/D1; CDP slow initial homepage only, 100ms latency, 200000 bytes/s download and 93750 bytes/s upload",
+  "browser": "159.0.4402.55",
+  "initial": {
+    "headingMs": 833.5640999999999,
+    "paints": [
+      {
+        "name": "first-paint",
+        "ms": 960
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 960
+      }
+    ],
+    "responses": 6,
+    "bodyBytes": 329273,
+    "modelResponses": [],
+    "responsesByPath": [
+      {
+        "url": "/",
+        "bytes": 331
+      },
+      {
+        "url": "/assets/index-CjF51hyi.css",
+        "bytes": 7441
+      },
+      {
+        "url": "/assets/index-BqMv394W.js",
+        "bytes": 76943
+      },
+      {
+        "url": "/fonts/source.woff2",
+        "bytes": 28872
+      },
+      {
+        "url": "/fonts/fraunces.woff2",
+        "bytes": 36444
+      },
+      {
+        "url": "/photos/cat-01.jpg",
+        "bytes": 179242
+      }
+    ]
+  },
+  "host": {
+    "coldMatchingMs": 1415.8535000000002,
+    "warmMatchingMs": 872.3993999999993,
+    "responses": 24,
+    "bodyBytes": 9542459,
+    "modelResponses": [
+      {
+        "url": "/model/manifest.json",
+        "bytes": 950
+      },
+      {
+        "url": "/model/gallery.json",
+        "bytes": 211111
+      },
+      {
+        "url": "/model/encoder.onnx",
+        "bytes": 5651748
+      },
+      {
+        "url": "/model/wasm/ort-wasm-simd-threaded.mjs",
+        "bytes": 8475
+      },
+      {
+        "url": "/model/wasm/ort-wasm-simd-threaded.wasm",
+        "bytes": 2909780
+      },
+      {
+        "url": "/model/manifest.json",
+        "bytes": 0
+      },
+      {
+        "url": "/model/gallery.json",
+        "bytes": 0
+      },
+      {
+        "url": "/model/encoder.onnx",
+        "bytes": 0
+      },
+      {
+        "url": "/model/wasm/ort-wasm-simd-threaded.mjs",
+        "bytes": 0
+      },
+      {
+        "url": "/model/wasm/ort-wasm-simd-threaded.wasm",
+        "bytes": 0
+      }
+    ],
+    "responsesByPath": [
+      {
+        "url": "/create",
+        "bytes": 331
+      },
+      {
+        "url": "/assets/index-CjF51hyi.css",
+        "bytes": 7441
+      },
+      {
+        "url": "/assets/index-BqMv394W.js",
+        "bytes": 76943
+      },
+      {
+        "url": "/photos/dog-02.jpg",
+        "bytes": 116962
+      },
+      {
+        "url": "/photos/cat-02.jpg",
+        "bytes": 90717
+      },
+      {
+        "url": "/fonts/source.woff2",
+        "bytes": 28872
+      },
+      {
+        "url": "/fonts/fraunces.woff2",
+        "bytes": 36444
+      },
+      {
+        "url": "/model/manifest.json",
+        "bytes": 950
+      },
+      {
+        "url": "/model/gallery.json",
+        "bytes": 211111
+      },
+      {
+        "url": "/assets/encoder.worker-CZ-Gu974.js",
+        "bytes": 0
+      },
+      {
+        "url": "/model/encoder.onnx",
+        "bytes": 5651748
+      },
+      {
+        "url": "/model/wasm/ort-wasm-simd-threaded.mjs",
+        "bytes": 8475
+      },
+      {
+        "url": "/model/wasm/ort-wasm-simd-threaded.wasm",
+        "bytes": 2909780
+      },
+      {
+        "url": "/photos/cat-07.jpg",
+        "bytes": 97841
+      },
+      {
+        "url": "/photos/cat-13.jpg",
+        "bytes": 124989
+      },
+      {
+        "url": "/photos/cat-01.jpg",
+        "bytes": 179242
+      },
+      {
+        "url": "/model/manifest.json",
+        "bytes": 0
+      },
+      {
+        "url": "/model/gallery.json",
+        "bytes": 0
+      },
+      {
+        "url": "/assets/encoder.worker-CZ-Gu974.js",
+        "bytes": 0
+      },
+      {
+        "url": "/model/encoder.onnx",
+        "bytes": 0
+      },
+      {
+        "url": "/model/wasm/ort-wasm-simd-threaded.mjs",
+        "bytes": 0
+      },
+      {
+        "url": "/model/wasm/ort-wasm-simd-threaded.wasm",
+        "bytes": 0
+      },
+      {
+        "url": "/api/cards",
+        "bytes": 92
+      },
+      {
+        "url": "/api/cards/[id]",
+        "bytes": 521
+      }
+    ]
+  },
+  "guest": {
+    "responses": 11,
+    "bodyBytes": 330786,
+    "modelResponses": [],
+    "responsesByPath": [
+      {
+        "url": "/card/[id]",
+        "bytes": 331
+      },
+      {
+        "url": "/assets/index-CjF51hyi.css",
+        "bytes": 7441
+      },
+      {
+        "url": "/assets/index-BqMv394W.js",
+        "bytes": 76943
+      },
+      {
+        "url": "/api/cards/[id]",
+        "bytes": 524
+      },
+      {
+        "url": "/fonts/source.woff2",
+        "bytes": 28872
+      },
+      {
+        "url": "/fonts/fraunces.woff2",
+        "bytes": 36444
+      },
+      {
+        "url": "/photos/cat-01.jpg",
+        "bytes": 179242
+      },
+      {
+        "url": "/api/cards/[id]/gifts",
+        "bytes": 110
+      },
+      {
+        "url": "/api/demo/gifts/[id]/confirm",
+        "bytes": 108
+      },
+      {
+        "url": "/api/gifts/[id]",
+        "bytes": 185
+      },
+      {
+        "url": "/api/cards/[id]",
+        "bytes": 586
+      }
+    ]
+  }
+}

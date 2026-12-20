@@ -1,0 +1,27 @@
+name = "pawmatch-local"
+main = "worker.ts"
+compatibility_date = "2025-06-01"
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*", "/card/*"]
+binding = "ASSETS"
+[[d1_databases]]
+binding = "DB"
+database_name = "pawmatch"
+database_id = "00000000-0000-0000-0000-000000000001"
+migrations_dir = "migrations"
+
+# Wrangler 4.20 supports these rate-limit bindings using the legacy declaration.
+# Each counter is scoped to a Cloudflare location and is approximate.
+[[unsafe.bindings]]
+name = "API_NETWORK_LIMIT"
+type = "ratelimit"
+namespace_id = "59401701"
+simple = { limit = 240, period = 60 }
+
+[[unsafe.bindings]]
+name = "NEW_SESSION_LIMIT"
+type = "ratelimit"
+namespace_id = "59401702"
+simple = { limit = 30, period = 60 }

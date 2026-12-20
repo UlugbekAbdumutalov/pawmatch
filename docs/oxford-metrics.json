@@ -1,0 +1,429 @@
+{
+  "mode": "Oxford-IIIT Pet trainval breed-proxy diagnostic",
+  "seed": 20261220,
+  "official_trainval": 3680,
+  "selected": 592,
+  "decoded": 592,
+  "excluded": {
+    "exact_duplicates": 0,
+    "near_duplicates": 0,
+    "decode_error": 0
+  },
+  "pool11": {
+    "development": {
+      "queries": 74,
+      "gallery": 222,
+      "zero_ideal": 34,
+      "support": {
+        "1": 16,
+        "2": 24
+      },
+      "metrics": {
+        "random": {
+          "n": 40,
+          "ndcg3": 0.20298665316327158,
+          "precision3": 0.11333333333333333,
+          "coverage": 0.8513513513513513,
+          "per_species": {
+            "1": 0.22287223699299555,
+            "2": 0.18972959727678895
+          }
+        },
+        "0": {
+          "n": 40,
+          "ndcg3": 0.31757159967357024,
+          "precision3": 0.1583333333333333,
+          "coverage": 0.3918918918918919,
+          "per_species": {
+            "1": 0.36350069873176666,
+            "2": 0.28695220030143925
+          }
+        },
+        "0.25": {
+          "n": 40,
+          "ndcg3": 0.38655065885968426,
+          "precision3": 0.175,
+          "coverage": 0.38738738738738737,
+          "per_species": {
+            "1": 0.4198718380031534,
+            "2": 0.3643365394307048
+          }
+        },
+        "0.5": {
+          "n": 40,
+          "ndcg3": 0.5025934102268353,
+          "precision3": 0.2333333333333333,
+          "coverage": 0.40540540540540543,
+          "per_species": {
+            "1": 0.5623494672499606,
+            "2": 0.4627560388780852
+          }
+        },
+        "0.75": {
+          "n": 40,
+          "ndcg3": 0.7133825826386943,
+          "precision3": 0.31666666666666665,
+          "coverage": 0.4369369369369369,
+          "per_species": {
+            "1": 0.7757109882292328,
+            "2": 0.6718303122450019
+          }
+        },
+        "1": {
+          "n": 40,
+          "ndcg3": 0.7569845062971172,
+          "precision3": 0.3416666666666667,
+          "coverage": 0.4099099099099099,
+          "per_species": {
+            "1": 0.7642775683417075,
+            "2": 0.752122464934057
+          }
+        }
+      },
+      "paired_ndcg": {
+        "0.25": {
+          "delta_vs_color": 0.06897905918611406,
+          "lo95": 0.021719352343634705,
+          "hi95": 0.11728877408666896,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "0.5": {
+          "delta_vs_color": 0.18502181055326514,
+          "lo95": 0.10936539508966585,
+          "hi95": 0.26682594645931274,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "0.75": {
+          "delta_vs_color": 0.39581098296512407,
+          "lo95": 0.2788514115622745,
+          "hi95": 0.5193022067582297,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "1": {
+          "delta_vs_color": 0.439412906623547,
+          "lo95": 0.31007812009722907,
+          "hi95": 0.5821979679711871,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        }
+      }
+    },
+    "final": {
+      "queries": 74,
+      "gallery": 222,
+      "zero_ideal": 36,
+      "support": {
+        "1": 14,
+        "2": 24
+      },
+      "metrics": {
+        "random": {
+          "n": 38,
+          "ndcg3": 0.19344391366432942,
+          "precision3": 0.11140350877192982,
+          "coverage": 0.8513513513513513,
+          "per_species": {
+            "1": 0.20170119494636124,
+            "2": 0.1886271662498108
+          }
+        },
+        "0": {
+          "n": 38,
+          "ndcg3": 0.202303072362393,
+          "precision3": 0.12280701754385963,
+          "coverage": 0.3918918918918919,
+          "per_species": {
+            "1": 0.2504240323914165,
+            "2": 0.17423251234546258
+          }
+        },
+        "0.25": {
+          "n": 38,
+          "ndcg3": 0.30967884106901966,
+          "precision3": 0.15789473684210523,
+          "coverage": 0.3963963963963964,
+          "per_species": {
+            "1": 0.2825204221971562,
+            "2": 0.3255212520776067
+          }
+        },
+        "0.5": {
+          "n": 38,
+          "ndcg3": 0.46381631841381893,
+          "precision3": 0.21929824561403505,
+          "coverage": 0.4099099099099099,
+          "per_species": {
+            "1": 0.42899546096284513,
+            "2": 0.4841284852602204
+          }
+        },
+        "0.75": {
+          "n": 38,
+          "ndcg3": 0.6844519938752976,
+          "precision3": 0.3070175438596492,
+          "coverage": 0.3963963963963964,
+          "per_species": {
+            "1": 0.5567662492183258,
+            "2": 0.7589353449251979
+          }
+        },
+        "1": {
+          "n": 38,
+          "ndcg3": 0.7900978687969955,
+          "precision3": 0.3508771929824562,
+          "coverage": 0.3918918918918919,
+          "per_species": {
+            "1": 0.6789954609628451,
+            "2": 0.8549076067002499
+          }
+        }
+      },
+      "paired_ndcg": {
+        "0.25": {
+          "delta_vs_color": 0.10737576870662664,
+          "lo95": 0.03187392011640184,
+          "hi95": 0.19262331492833917,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "0.5": {
+          "delta_vs_color": 0.261513246051426,
+          "lo95": 0.15739345199015814,
+          "hi95": 0.3633425831684968,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "0.75": {
+          "delta_vs_color": 0.4821489215129046,
+          "lo95": 0.36055297249984053,
+          "hi95": 0.6014526391477597,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "1": {
+          "delta_vs_color": 0.5877947964346025,
+          "lo95": 0.4540262418361589,
+          "hi95": 0.7130290107719502,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        }
+      }
+    },
+    "dev_best_alpha": 1
+  },
+  "pool50": {
+    "development": {
+      "queries": 74,
+      "gallery": 222,
+      "zero_ideal": 3,
+      "support": {
+        "1": 24,
+        "2": 47
+      },
+      "metrics": {
+        "random": {
+          "n": 71,
+          "ndcg3": 0.06211885529096249,
+          "precision3": 0.05915492957746478,
+          "coverage": 1.0,
+          "per_species": {
+            "1": 0.08090969943118805,
+            "2": 0.052523530623613285
+          }
+        },
+        "0": {
+          "n": 71,
+          "ndcg3": 0.12817195041681992,
+          "precision3": 0.11267605633802816,
+          "coverage": 0.5900900900900901,
+          "per_species": {
+            "1": 0.20833333333333334,
+            "2": 0.08723847828923859
+          }
+        },
+        "0.25": {
+          "n": 71,
+          "ndcg3": 0.21444000399210686,
+          "precision3": 0.16901408450704225,
+          "coverage": 0.5945945945945946,
+          "per_species": {
+            "1": 0.2547725049345213,
+            "2": 0.1938446843619378
+          }
+        },
+        "0.5": {
+          "n": 71,
+          "ndcg3": 0.3943428909615876,
+          "precision3": 0.3192488262910797,
+          "coverage": 0.6171171171171171,
+          "per_species": {
+            "1": 0.3525389061892623,
+            "2": 0.415689606590009
+          }
+        },
+        "0.75": {
+          "n": 71,
+          "ndcg3": 0.5878319829919463,
+          "precision3": 0.4741784037558685,
+          "coverage": 0.5990990990990991,
+          "per_species": {
+            "1": 0.5231037706723782,
+            "2": 0.62088468715513
+          }
+        },
+        "1": {
+          "n": 71,
+          "ndcg3": 0.6481531713612828,
+          "precision3": 0.5305164319248826,
+          "coverage": 0.6126126126126126,
+          "per_species": {
+            "1": 0.5625580385692939,
+            "2": 0.691861324276341
+          }
+        }
+      },
+      "paired_ndcg": {
+        "0.25": {
+          "delta_vs_color": 0.08626805357528698,
+          "lo95": 0.043738369621500406,
+          "hi95": 0.136147230812345,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "0.5": {
+          "delta_vs_color": 0.2661709405447677,
+          "lo95": 0.1940243813687906,
+          "hi95": 0.3423281487657685,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "0.75": {
+          "delta_vs_color": 0.4596600325751263,
+          "lo95": 0.373644016771652,
+          "hi95": 0.543259422178017,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "1": {
+          "delta_vs_color": 0.5199812209444629,
+          "lo95": 0.4253667437287948,
+          "hi95": 0.610853396425109,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        }
+      }
+    },
+    "final": {
+      "queries": 74,
+      "gallery": 222,
+      "zero_ideal": 3,
+      "support": {
+        "1": 24,
+        "2": 47
+      },
+      "metrics": {
+        "random": {
+          "n": 71,
+          "ndcg3": 0.05969894671492758,
+          "precision3": 0.05258215962441314,
+          "coverage": 1.0,
+          "per_species": {
+            "1": 0.08711018021835504,
+            "2": 0.04570172109615612
+          }
+        },
+        "0": {
+          "n": 71,
+          "ndcg3": 0.09647793329173578,
+          "precision3": 0.07511737089201878,
+          "coverage": 0.5855855855855856,
+          "per_species": {
+            "1": 0.16119874694210684,
+            "2": 0.06342900717239733
+          }
+        },
+        "0.25": {
+          "n": 71,
+          "ndcg3": 0.15744905854355987,
+          "precision3": 0.11737089201877936,
+          "coverage": 0.5990990990990991,
+          "per_species": {
+            "1": 0.18843234568736592,
+            "2": 0.14162780553395676
+          }
+        },
+        "0.5": {
+          "n": 71,
+          "ndcg3": 0.30109728436786093,
+          "precision3": 0.2300469483568075,
+          "coverage": 0.581081081081081,
+          "per_species": {
+            "1": 0.26408536052638837,
+            "2": 0.31999699015925115
+          }
+        },
+        "0.75": {
+          "n": 71,
+          "ndcg3": 0.5231451595895845,
+          "precision3": 0.3568075117370892,
+          "coverage": 0.581081081081081,
+          "per_species": {
+            "1": 0.36010314754498535,
+            "2": 0.6064006551017201
+          }
+        },
+        "1": {
+          "n": 71,
+          "ndcg3": 0.6354616821438026,
+          "precision3": 0.4647887323943661,
+          "coverage": 0.5900900900900901,
+          "per_species": {
+            "1": 0.47666459907119024,
+            "2": 0.7165495543510939
+          }
+        }
+      },
+      "paired_ndcg": {
+        "0.25": {
+          "delta_vs_color": 0.060971125251824104,
+          "lo95": 0.02646576008697408,
+          "hi95": 0.10668850417322195,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "0.5": {
+          "delta_vs_color": 0.20461935107612517,
+          "lo95": 0.13864048028663142,
+          "hi95": 0.2775877556417882,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "0.75": {
+          "delta_vs_color": 0.42666722629784865,
+          "lo95": 0.3339769058463227,
+          "hi95": 0.5200489661278277,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        },
+        "1": {
+          "delta_vs_color": 0.5389837488520669,
+          "lo95": 0.4411474295714826,
+          "hi95": 0.6315334535532598,
+          "replicates": 1000,
+          "unit": "query; descriptive, not rescuer-group"
+        }
+      }
+    },
+    "dev_best_alpha": 1
+  },
+  "limitations": [
+    "Breed labels are a separate proxy from coat colors.",
+    "Unknown actual animal identity and photographer/rescuer; exact and near image hashes cannot guarantee disjoint real identities.",
+    "Fixed cap per class; zero ideal gain queries reported and excluded from nDCG.",
+    "Development and final image groups disjoint; no raw image, identity, or embedding output."
+  ],
+  "seconds": 8.028647200000705
+}

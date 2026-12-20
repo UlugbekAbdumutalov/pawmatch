@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "EXIF-rotated JPEG, low-light JPEG, still WebP and blank-image recovery",
+    "Animated WebP rejected",
+    "Unicode adoption nickname with empty PNG export",
+    "Private recurring calendar includes local date and generic new-card link only",
+    "Host redaction revokes public link"
+  ]
+}

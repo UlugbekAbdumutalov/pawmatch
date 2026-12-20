@@ -1,0 +1,11 @@
+{
+  "browser": "159.0.4402.72",
+  "checks": [
+    "Missing nickname has a clear recovery and focus; help opens separately",
+    "Photo-free mobile path, three progress stages and back-navigation preserve pet details",
+    "Host sees invite link and main action immediately while settings and fees stay collapsed",
+    "Guest gift is a focused two-step journey, with explicit validation, editable selection and safe exit",
+    "Completed gift returns directly to an updated postcard with visible confirmation",
+    "Home, creation and guest card layouts have no overflow at five viewport widths"
+  ]
+}

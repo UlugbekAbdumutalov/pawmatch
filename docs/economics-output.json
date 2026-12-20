@@ -1,0 +1,160 @@
+{
+  "assumptions": {
+    "monthlyActive": 1000,
+    "cards": 50,
+    "guestsPerCard": 4,
+    "completionScenarios": [
+      0,
+      0.05,
+      0.2,
+      0.35
+    ],
+    "typicalAmountRM": 20,
+    "percentFee": 0.03,
+    "fixedFeeRM": 1,
+    "hostingRM": 0,
+    "variableCostPerGiftRM": 0,
+    "reversalFraction": 0,
+    "paidHostingUSD": 5,
+    "exchangeRateRMperUSD": 4.5,
+    "exchangeRateNote": "Illustrative sensitivity only, not a quoted exchange rate.",
+    "domainUSD": 0,
+    "monitoringUSD": 0
+  },
+  "free": [
+    {
+      "completion": 0,
+      "completed": 0,
+      "grossRM": 0,
+      "feesRM": 0.0,
+      "estimatedRemainderRM": 0.0,
+      "hostingRM": 0,
+      "breakEven": 0,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.05,
+      "completed": 10,
+      "grossRM": 200,
+      "feesRM": 16.0,
+      "estimatedRemainderRM": 184.0,
+      "hostingRM": 0,
+      "breakEven": 0,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.2,
+      "completed": 40,
+      "grossRM": 800,
+      "feesRM": 64.0,
+      "estimatedRemainderRM": 736.0,
+      "hostingRM": 0,
+      "breakEven": 0,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.35,
+      "completed": 70,
+      "grossRM": 1400,
+      "feesRM": 112.0,
+      "estimatedRemainderRM": 1288.0,
+      "hostingRM": 0,
+      "breakEven": 0,
+      "actualFundsRM": 0
+    }
+  ],
+  "paidSensitivity": [
+    {
+      "completion": 0,
+      "completed": 0,
+      "grossRM": 0,
+      "feesRM": 0.0,
+      "estimatedRemainderRM": -22.5,
+      "hostingRM": 22.5,
+      "breakEven": 2,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.05,
+      "completed": 10,
+      "grossRM": 200,
+      "feesRM": 16.0,
+      "estimatedRemainderRM": 161.5,
+      "hostingRM": 22.5,
+      "breakEven": 2,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.2,
+      "completed": 40,
+      "grossRM": 800,
+      "feesRM": 64.0,
+      "estimatedRemainderRM": 713.5,
+      "hostingRM": 22.5,
+      "breakEven": 2,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.35,
+      "completed": 70,
+      "grossRM": 1400,
+      "feesRM": 112.0,
+      "estimatedRemainderRM": 1265.5,
+      "hostingRM": 22.5,
+      "breakEven": 2,
+      "actualFundsRM": 0
+    }
+  ],
+  "amountSensitivity": [
+    {
+      "completion": 0.2,
+      "completed": 40,
+      "grossRM": 200,
+      "feesRM": 46.0,
+      "estimatedRemainderRM": 154.0,
+      "hostingRM": 0,
+      "breakEven": 0,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.2,
+      "completed": 40,
+      "grossRM": 400,
+      "feesRM": 52.0,
+      "estimatedRemainderRM": 348.0,
+      "hostingRM": 0,
+      "breakEven": 0,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.2,
+      "completed": 40,
+      "grossRM": 800,
+      "feesRM": 64.0,
+      "estimatedRemainderRM": 736.0,
+      "hostingRM": 0,
+      "breakEven": 0,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.2,
+      "completed": 40,
+      "grossRM": 1600,
+      "feesRM": 88.0,
+      "estimatedRemainderRM": 1512.0,
+      "hostingRM": 0,
+      "breakEven": 0,
+      "actualFundsRM": 0
+    },
+    {
+      "completion": 0.2,
+      "completed": 40,
+      "grossRM": 4000,
+      "feesRM": 160.0,
+      "estimatedRemainderRM": 3840.0,
+      "hostingRM": 0,
+      "breakEven": 0,
+      "actualFundsRM": 0
+    }
+  ]
+}

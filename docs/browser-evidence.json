@@ -1,0 +1,511 @@
+{
+  "browser": "159.0.4402.72",
+  "base": "http://127.0.0.1:8790",
+  "checks": [
+    "Desktop and mobile home render",
+    "Sample uses real browser ONNX visual matching, distinct candidates",
+    "Fresh card has zero gifts and private host controls",
+    "Second context adds RM20 and one stamp; fee estimate RM18.40",
+    "Two separate guests reconcile RM30, two stamps and RM27.10 after reload",
+    "PNG keepsake downloads at 1800 × 1200",
+    "D1 authorization, exact idempotency, races, reversal, cancellation, failure, amount validation, pagination, and late confirmation",
+    "Fresh local file yields different actual ranked results",
+    "Five responsive viewport widths without horizontal overflow",
+    "Same-origin journey; no image, filename, crop or embedding in API payloads"
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "/"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-02.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/dog-02.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/model/gallery.json"
+    },
+    {
+      "method": "GET",
+      "url": "/model/manifest.json"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/encoder.worker-CZ-Gu974.js"
+    },
+    {
+      "method": "GET",
+      "url": "/model/encoder.onnx"
+    },
+    {
+      "method": "GET",
+      "url": "/model/wasm/ort-wasm-simd-threaded.mjs"
+    },
+    {
+      "method": "GET",
+      "url": "/model/wasm/ort-wasm-simd-threaded.wasm"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-13.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-07.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "POST",
+      "url": "/api/cards",
+      "body": "[\"name\",\"age\",\"occasion\",\"pet\",\"dedication\",\"key\"]"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/card/[id]"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "POST",
+      "url": "/api/cards/[id]/gifts",
+      "body": "[\"key\",\"amount\",\"stamp\",\"wish\"]"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "POST",
+      "url": "/api/demo/gifts/[id]/confirm",
+      "body": "[\"outcome\"]"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/gifts/[id]"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/card/[id]"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "POST",
+      "url": "/api/cards/[id]/gifts",
+      "body": "[\"key\",\"amount\",\"stamp\",\"wish\"]"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "POST",
+      "url": "/api/demo/gifts/[id]/confirm",
+      "body": "[\"outcome\"]"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/gifts/[id]"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/card/[id]"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/export-D88iD2D_.js"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/create"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-02.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/dog-02.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/model/gallery.json"
+    },
+    {
+      "method": "GET",
+      "url": "/model/manifest.json"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/encoder.worker-CZ-Gu974.js"
+    },
+    {
+      "method": "GET",
+      "url": "/model/encoder.onnx"
+    },
+    {
+      "method": "GET",
+      "url": "/model/wasm/ort-wasm-simd-threaded.mjs"
+    },
+    {
+      "method": "GET",
+      "url": "/model/wasm/ort-wasm-simd-threaded.wasm"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-09.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-10.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-03.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BqMv394W.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-CjF51hyi.css"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    }
+  ],
+  "errors": [],
+  "coldMatchingMs": 1399,
+  "sampleRanks": [
+    "Kaya",
+    "Manja",
+    "Luna"
+  ],
+  "freshRanks": [
+    "Bayang",
+    "Mimi",
+    "Suri"
+  ]
+}

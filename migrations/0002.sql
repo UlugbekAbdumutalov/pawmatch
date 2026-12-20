@@ -1,0 +1,5 @@
+CREATE TABLE sessions (verifier TEXT PRIMARY KEY, expires INTEGER NOT NULL);
+CREATE INDEX sessions_expiry ON sessions(expires);
+ALTER TABLE cards ADD COLUMN fund_id TEXT NOT NULL DEFAULT '';
+ALTER TABLE gifts ADD COLUMN fund_id TEXT NOT NULL DEFAULT '';
+ALTER TABLE gifts ADD COLUMN currency TEXT NOT NULL DEFAULT 'MYR' CHECK(currency='MYR');

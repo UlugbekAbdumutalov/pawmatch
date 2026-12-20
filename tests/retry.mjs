@@ -1,0 +1,10 @@
+import {chromium} from 'playwright';import assert from 'node:assert/strict';import fs from 'node:fs/promises';
+const base=process.env.PAWMATCH_URL||'http://127.0.0.1:8787';
+const browser=await chromium.launch({headless:true,channel:process.platform==='win32'?'msedge':undefined});const host=await browser.newContext(),guest=await browser.newContext();const p=await guest.newPage();
+try{
+ await host.request.get(base+'/api/session');const r=await host.request.post(base+'/api/cards',{headers:{origin:base},data:{key:crypto.randomUUID(),name:'Milo',occasion:'birthday',age:4,pet:'cat-01',dedication:''}});assert.equal(r.status(),200);const id=(await r.json()).id;await p.goto(base+'/card/'+id);
+ await p.getByRole('button',{name:'Add a demo gift'}).click();await p.getByRole('button',{name:'RM20',exact:true}).click();await p.getByRole('button',{name:'Sardine tin',exact:true}).click();await p.getByRole('button',{name:'Review gift'}).click();
+ let intercepted=false;await p.route('**/api/demo/gifts/*/confirm',async route=>{if(!intercepted){intercepted=true;const response=await route.fetch();assert.equal(response.status(),200);await route.abort('failed')}else await route.continue()});
+ await p.getByRole('button',{name:'Simulate RM20 gift'}).click();await p.getByRole('alert').waitFor();const first=await (await host.request.get(base+'/api/cards/'+id)).json();assert.equal(first.count,1);
+ await p.reload();await p.getByRole('button',{name:'Simulate RM20 gift'}).waitFor();await p.getByRole('button',{name:'Simulate RM20 gift'}).click();await p.getByRole('heading',{name:'Your stamp is on the card!'}).waitFor();const second=await (await host.request.get(base+'/api/cards/'+id)).json();assert.equal(second.count,1);assert.equal(second.gross,2000);await fs.writeFile('docs/retry-evidence.json',JSON.stringify({status:'passed',beforeRetry:first.count,afterRetry:second.count,grossSen:second.gross,lostResponse:'server success response deliberately aborted; page reloaded and resumed the existing intent'},null,2));console.log('PASS committed but lost response, reload and safe existing-intent retry');
+}finally{await browser.close()}

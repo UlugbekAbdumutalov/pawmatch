@@ -1,0 +1,458 @@
+[
+  {
+    "id": "cat-01",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_Tabby,_Staring.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Orange_Tabby%2C_Staring.jpg",
+    "author": "Whtwtr",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "d2b01fb038afbb262b4410b787c8c1b0bb970bf2df46b678bec0553f04da7e6a",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 800,
+    "height": 800,
+    "description": "My cat garfield, age 17"
+  },
+  {
+    "id": "cat-02",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_tabby_cat_closeup.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/Orange_tabby_cat_closeup.jpg",
+    "author": "Miscellaneous contributor",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "55f24cab430b66d5a2aaaa5ae21d665e61b7285040d39397faf631bdc673b781",
+    "focal": [
+      0.28,
+      0.5
+    ],
+    "width": 800,
+    "height": 532,
+    "description": "Closeup photo of an orange tabby cat."
+  },
+  {
+    "id": "cat-03",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:A_tuxedo_cat_looking_at_the_window.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/A_tuxedo_cat_looking_at_the_window.jpg",
+    "author": "Punkressph",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "57f0b30b27254903c495fdf4ab6e5af61ea90b1976b7057ce15ac719c73b92c4",
+    "focal": [
+      0.55,
+      0.3
+    ],
+    "width": 600,
+    "height": 800,
+    "description": "A tuxedo cat looking at the window"
+  },
+  {
+    "id": "cat-04",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:Tuxedo_cat,_front_view.png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/07/Tuxedo_cat%2C_front_view.png",
+    "author": "Ryan Schwark",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "ac9f92b080b30a09b97e61f586c192e7d330869251998051bf6836ec14d3d1e1",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 638,
+    "height": 800,
+    "description": "Tuxedo cat sitting on a couch"
+  },
+  {
+    "id": "cat-05",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:White_kitten_2.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/White_kitten_2.jpg",
+    "author": "Lisafern",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "2f119db5b4bb5a54691fb0b7a86f974107a5169a89a776cfe99939906bd1f3ca",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 800,
+    "height": 536,
+    "description": "A white kitten on a blue blanket"
+  },
+  {
+    "id": "cat-06",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:Gray-Brown_Tabby_Cat.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Gray-Brown_Tabby_Cat.jpg",
+    "author": "Miscellaneous contributor",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "f31aabb3be3a900f5f52eeaa33e081b222308fc00cb74aecc50d8d25b82b6632",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 800,
+    "height": 684,
+    "description": "Photo of a gray-brown tabby cat."
+  },
+  {
+    "id": "cat-07",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:Fat_Gray_Tabby_Cat.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Fat_Gray_Tabby_Cat.jpg",
+    "author": "TheeRizzingler",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "4ca5e65bce4b1559635fd9f1be6cfbc4a72d4b28763fc049fd55b09f7f7565c1",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 600,
+    "height": 800,
+    "description": "A fat gray tabby cat, has a few Maine Coon characteristics"
+  },
+  {
+    "id": "cat-09",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:BOMBAY_CAT.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/BOMBAY_CAT.jpg",
+    "author": "Anjeagotilla0920",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "e34e66008a0686cd02b92c8f12cc320979bf25cc0013ca0cd912de48a1cac68a",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 600,
+    "height": 800,
+    "description": "the black cat was underlying on the rock"
+  },
+  {
+    "id": "cat-10",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:BAPhoto-Portrait.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/BAPhoto-Portrait.jpg",
+    "author": "HJAndrews",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "3f165ae745775da983cdd35c876bf5830a86b3921a1eef84a4ec16cee71bba43",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 712,
+    "height": 800,
+    "description": "A black cat"
+  },
+  {
+    "id": "cat-11",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:Domesticcalicocat.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Domesticcalicocat.jpg",
+    "author": "Boligomaxd",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "f037f6198a8bb99ce77448d2fbd4d825915029f8e0ffdef2f84d09a49a02b3fa",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 369,
+    "height": 800,
+    "description": "A domestic calico cat."
+  },
+  {
+    "id": "cat-12",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:Calico_Cat_Asleep.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Calico_Cat_Asleep.jpg",
+    "author": "User: Am9489",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "1cb52239c5c2daab747de34d55fa6c3d90a820f2b17f63cbb7ae1fd2fa3a08fb",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 480,
+    "height": 360,
+    "description": "Calico Cat Asleep"
+  },
+  {
+    "id": "cat-13",
+    "species": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:Cat_portrait_(17236370444).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Cat_portrait_%2817236370444%29.jpg",
+    "author": "Roy Tanck from Huizen, The Netherlands",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "7ce428c2c31c0198d7d16ad1a534fb1ff7c3f6862e3f798cfd66cf6fca9ff815",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 800,
+    "height": 533,
+    "description": "Cat portrait"
+  },
+  {
+    "id": "dog-01",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Dog_looking_into_camera_(20897835243).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Dog_looking_into_camera_%2820897835243%29.jpg",
+    "author": "StockyPics",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "ee31dbbd54d4ab6589358a73e2f43f5d01d45878dd51b0aeb5c5d16c8ebbbb7a",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 800,
+    "height": 533,
+    "description": "A dog looking into the camera, by Jordy Vlug. All StockyPics photos can be used freely, for more see StockyPics.com"
+  },
+  {
+    "id": "dog-02",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Pies_%22Pogo%22.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Pies_%22Pogo%22.jpg",
+    "author": "Anita Jankowska",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "83bcffab8ca19ef9defad10cc3e1703f030753c7d71c358e6d1745e0aad8364a",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 800,
+    "height": 748,
+    "description": "Mixed-breed dog"
+  },
+  {
+    "id": "dog-03",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Cute_little_dog.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cute_little_dog.jpg",
+    "author": "Katy B. Swallow",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "eb99cdede32af8d1dda91e3c322a54287508583fc125d6ddfe89f4ef89c735d5",
+    "focal": [
+      0.95,
+      0.72
+    ],
+    "width": 800,
+    "height": 600,
+    "description": "Cute chihuahua dog taking a nap"
+  },
+  {
+    "id": "dog-04",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Cute_Small_Senior_Mixed-Breed_Dog.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Cute_Small_Senior_Mixed-Breed_Dog.jpg",
+    "author": "Twawri",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "d4286fc8d4891b1a801d1d2a95ed6c29a5bb5bd2264e6df32e1090da171c6417",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 800,
+    "height": 600,
+    "description": "A senior Jack Russel-Chihuahua mix dog (has other breeds in the mix) sitting on some blankets."
+  },
+  {
+    "id": "dog-05",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:DogBrown.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/23/DogBrown.jpg",
+    "author": "Frank-3",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "eb0fec6940beb07bd66be0eb7378b90b46d0693e030b71d9c23eabddfd0e4a7a",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 800,
+    "height": 533,
+    "description": "Brown Dog"
+  },
+  {
+    "id": "dog-06",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_dog_head_tilt.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Black_dog_head_tilt.jpg",
+    "author": "Reid Campbell",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "0471f0d0fc3942efa71b0f94090dac1cc961e7e52850b59e06248c10063f480d",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 640,
+    "height": 800,
+    "description": "Black schnoodle puppy tilting head portrait"
+  },
+  {
+    "id": "dog-07",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_labrador_retriever.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Portrait_of_a_labrador_retriever.jpg",
+    "author": "Dktue",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "c4e95833da46cd07fce93747811e24a831f6bf0be9e7a61da6c988fe9a11e615",
+    "focal": [
+      0.85,
+      0.35
+    ],
+    "width": 800,
+    "height": 533,
+    "description": "Portrait of a labrador retriever"
+  },
+  {
+    "id": "dog-09",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:White_Samoyed_dog.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/White_Samoyed_dog.jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "d3bb42c3660456cbc9f6770d06bfae5e898aae8be30e0ab1cba918c3f8b68be2",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 663,
+    "height": 800,
+    "description": "White Samoyed dog"
+  },
+  {
+    "id": "dog-10",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:West-highland-white-terrier-dog.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/West-highland-white-terrier-dog.jpg",
+    "author": "Karen Arnold",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "9fa81984e4c6bfef8339be48e8eb8d8d4087a5ca9329b5a49f7648772fb8d9f1",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 615,
+    "height": 545,
+    "description": "Sweet portrait of a westie, West Highland White Terrier dog"
+  },
+  {
+    "id": "dog-11",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Domesticated_dog.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Domesticated_dog.jpg",
+    "author": "Raizkgh",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "2910c1b5138dd9f7b496fbadf153f63c8ce2b57f83184f3f4d2f725050634586",
+    "focal": [
+      0.48,
+      0.38
+    ],
+    "width": 600,
+    "height": 800,
+    "description": "Dog lying"
+  },
+  {
+    "id": "dog-12",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Beagle-dog.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Beagle-dog.jpg",
+    "author": "Karen Arnold",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "47ae92b3bba19a382143e2e7b328d7a2f06ef00cd69c0dadafc5d4a8fc3aaec8",
+    "focal": [
+      0.28,
+      0.67
+    ],
+    "width": 615,
+    "height": 410,
+    "description": "Profile image of a beagle dog walking on the green grass"
+  },
+  {
+    "id": "dog-13",
+    "species": "dog",
+    "source": "https://commons.wikimedia.org/wiki/File:Cute_street_dog.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Cute_street_dog.jpg",
+    "author": "Abhi3120",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "checked": "2026-12-20",
+    "changes": "EXIF orientation, RGB conversion, resized and JPEG encoded; metadata removed",
+    "sha256": "4f362a399e7e42a8b82058ec972d1159bd9fa0db0b71efa7cf6704744e5faa2e",
+    "focal": [
+      0.5,
+      0.5
+    ],
+    "width": 800,
+    "height": 533,
+    "description": "Found a cute dog on the street"
+  }
+]

@@ -1,0 +1,265 @@
+{
+  "mode": "Public sample smoke: transformed same-image identity retrieval",
+  "seed": 20261220,
+  "development": {
+    "0": {
+      "n": 6,
+      "recall1": 0.5,
+      "recall3": 0.6666666666666666,
+      "mrr": 0.6180555555555556
+    },
+    "0.25": {
+      "n": 6,
+      "recall1": 0.6666666666666666,
+      "recall3": 0.8333333333333334,
+      "mrr": 0.7833333333333333
+    },
+    "0.5": {
+      "n": 6,
+      "recall1": 0.8333333333333334,
+      "recall3": 0.8333333333333334,
+      "mrr": 0.875
+    },
+    "0.75": {
+      "n": 6,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr": 1.0
+    },
+    "1": {
+      "n": 6,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr": 1.0
+    },
+    "random": {
+      "n": 6,
+      "recall1": 0.16666666666666666,
+      "recall3": 0.3333333333333333,
+      "mrr": 0.31607744107744107
+    }
+  },
+  "final": {
+    "0": {
+      "n": 6,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr": 1.0
+    },
+    "0.25": {
+      "n": 6,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr": 1.0
+    },
+    "0.5": {
+      "n": 6,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr": 1.0
+    },
+    "0.75": {
+      "n": 6,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr": 1.0
+    },
+    "1": {
+      "n": 6,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr": 1.0
+    },
+    "random": {
+      "n": 6,
+      "recall1": 0.16666666666666666,
+      "recall3": 0.8333333333333334,
+      "mrr": 0.45959595959595956
+    }
+  },
+  "selectedAlpha": 0.75,
+  "deployedAlpha": 1,
+  "queryCount": 12,
+  "gallerySize": {
+    "cat": 11,
+    "dog": 11
+  },
+  "meanCpuInferenceMs": 4.215316666432045,
+  "wallSeconds": 0.30912700000044424,
+  "samples": {
+    "cat-02": [
+      "cat-01",
+      "cat-13",
+      "cat-07"
+    ],
+    "dog-02": [
+      "dog-13",
+      "dog-12",
+      "dog-04"
+    ]
+  },
+  "limitations": [
+    "Only 12 queries, 6 development and 6 final.",
+    "Same-image transformations are easier than independent photos. No historical coat, breed or behavioral conclusions.",
+    "Candidate galleries overlap across development/final.",
+    "No rescuer metadata or uncertainty estimates."
+  ],
+  "rows": [
+    {
+      "split": "development",
+      "query": "cat-01",
+      "species": "cat",
+      "rank": {
+        "0": 8,
+        "0.25": 5,
+        "0.5": 4,
+        "0.75": 1,
+        "1": 1,
+        "random": 11
+      }
+    },
+    {
+      "split": "development",
+      "query": "cat-04",
+      "species": "cat",
+      "rank": {
+        "0": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 9
+      }
+    },
+    {
+      "split": "development",
+      "query": "cat-06",
+      "species": "cat",
+      "rank": {
+        "0": 4,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 9
+      }
+    },
+    {
+      "split": "development",
+      "query": "dog-01",
+      "species": "dog",
+      "rank": {
+        "0": 3,
+        "0.25": 2,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 1
+      }
+    },
+    {
+      "split": "development",
+      "query": "dog-04",
+      "species": "dog",
+      "rank": {
+        "0": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 3
+      }
+    },
+    {
+      "split": "development",
+      "query": "dog-06",
+      "species": "dog",
+      "rank": {
+        "0": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 4
+      }
+    },
+    {
+      "split": "final",
+      "query": "cat-05",
+      "species": "cat",
+      "rank": {
+        "0": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 1
+      }
+    },
+    {
+      "split": "final",
+      "query": "cat-07",
+      "species": "cat",
+      "rank": {
+        "0": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 2
+      }
+    },
+    {
+      "split": "final",
+      "query": "cat-09",
+      "species": "cat",
+      "rank": {
+        "0": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 11
+      }
+    },
+    {
+      "split": "final",
+      "query": "dog-05",
+      "species": "dog",
+      "rank": {
+        "0": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 3
+      }
+    },
+    {
+      "split": "final",
+      "query": "dog-07",
+      "species": "dog",
+      "rank": {
+        "0": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 3
+      }
+    },
+    {
+      "split": "final",
+      "query": "dog-10",
+      "species": "dog",
+      "rank": {
+        "0": 1,
+        "0.25": 1,
+        "0.5": 1,
+        "0.75": 1,
+        "1": 1,
+        "random": 2
+      }
+    }
+  ]
+}

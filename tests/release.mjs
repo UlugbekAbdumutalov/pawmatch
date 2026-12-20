@@ -1,0 +1,1 @@
+import fs from 'node:fs';if(/PENDING/.test(fs.readFileSync('docs/RELEASE.md','utf8'))){console.error('Release has pending external or evidence checks.');process.exit(1)}console.log('Release checklist clear');

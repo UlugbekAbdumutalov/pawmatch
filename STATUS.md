@@ -1,0 +1,11 @@
+# PawMatch status — 20 December 2026
+
+Local core loop implemented, with a reviewed and simplified guided user interface and running at http://127.0.0.1:8787. React/TypeScript/Vite and Cloudflare Worker/D1 with real shared local persistence, two migrations, private expiring browser sessions, frozen beneficiary, server-derived totals and actual local photo retrieval. 22 active rights-cleared illustrative portraits, two samples, four fictional shelters and eight shared species funds. No account or real payment.
+
+Measured: full historical coat benchmark, primary visual encoder selected on development data, public-sample smoke notebook with 12 transformed queries, and Oxford official trainval diagnostic with 592 decoded records. The updated build, 10 browser acceptance groups, 6 design groups, 5 failure checks plus WebKit, 5 extras and lost-response retry test passed. Browser/Python identical-tensor parity passed all 12 fixtures, and independent decoding gave 35/36 shared top-three IDs. The host/guest journey reconciles RM30 in simulated gifts with two stamps and estimated RM27.10 net. The updated 99.48-second captioned demo and real 1800 × 1200 postcard are recorded. The refreshed source and public-only notebook archives were checked in clean isolated folders. Deployment, device/production verification and human review are pending. No public deployment, money, messages, invitations or submission occurred.
+
+Next command: `npm run dev` (PowerShell: `npm.cmd run dev`) after `npm ci`. Then use the sample, choose a portrait, copy the card link into a private window and simulate an RM20 gift.
+
+The owner supplied the Adoption Prediction archive. The full primary study and rerunnable notebook are complete: 10,562 retained profiles, 1,055 held-out queries, visual nDCG@3 0.582 vs color 0.496 and random 0.445. The paired visual-minus-color gain is 0.086 (95% interval 0.065–0.110). The app uses visual-only matching with a local histogram fallback. External publication/registration/submission require owner's authorization.
+
+UI refinement: three-step creation with optional photo matching, visible mobile invitation action, focused two-step gift checkout, clear success feedback, and collapsible settings/fees. Six design UX test groups passed, alongside the existing regression suites. See docs/DESIGN_REVIEW.md.

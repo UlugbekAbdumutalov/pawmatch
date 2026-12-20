@@ -20,7 +20,7 @@ Sources: [Kaggle Rules](https://www.kaggle.com/competitions/petfinder-ai-fur-goo
 | YouTube walkthrough, maximum three minutes | demo-final.mp4, 99.48 seconds, genuine app footage with narration and captions; public YouTube link pending |
 | Public end-to-end notebook in Project Files | notebooks/PawMatch.ipynb and public-only input bundle; local full and offline modes passed, Kaggle runtime publication pending |
 | Public live project with fresh inputs | Working Worker/D1 application and isolated deployment rehearsal; public Cloudflare URL pending authentication |
-| Public GitHub system source | Dedicated public repository at https://github.com/UlugbekAbdumutalov/pawmatch; source publication in progress |
+| Public GitHub system source | Dedicated public repository at https://github.com/UlugbekAbdumutalov/pawmatch; public source published |
 | Costs, model validation and who pays | Primary results, model card, economics and Writeup |
 
 The competition scores data science/modeling and impact/viability at 30 points each, functionality/UX at 20, operating cost/margin at 10, and writeup/video at 10. The video is the initial screening artifact. All eligible entries can be considered for the category awards.

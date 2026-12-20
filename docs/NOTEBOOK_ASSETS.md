@@ -4,7 +4,7 @@ PawMatch-notebook-assets.zip contains the executed notebook, the 6,078,503-byte 
 
 For network-disabled execution, attach the ZIP as an approved Kaggle project input named PawMatch-notebook-assets.zip, or attach its extracted folder preserving the same structure. The notebook locates the project root, PAWMATCH_ASSET_DIR, or the Kaggle mounted bundle, copying/extracting a mounted input to a writable subfolder. The 15-cell notebook automatically detects the authorized Adoption Prediction training layout or uses PAWMATCH_ADOPTION_PATH pointing to the original ZIP or extracted folder. Without this input it displays saved historical aggregates and runs the public sample smoke experiment. To execute the separately licensed Oxford diagnostic, provide both official archives outside the public project and set PAWMATCH_OXFORD_DIR. The notebook contains actual full historical results and aggregate Oxford output from real local runs.
 
-For exact runtime versions, requirements-notebook.txt pins numpy, pillow, onnxruntime, flatbuffers, packaging and protobuf. Use a networked machine with the same OS, architecture and Python version as the intended offline kernel to download wheels:
+For exact runtime versions, requirements-notebook.txt pins numpy, pillow, onnxruntime, flatbuffers, packaging and protobuf. A separate Kaggle dataset staging folder includes Linux CPython 3.12 wheels for offline dependency installation if needed. The notebook checks for the core packages and uses the mounted wheelhouse when a package is missing. Use a networked machine with the same OS, architecture and Python version as the intended offline kernel to download wheels:
 
 ```sh
 python -m pip download --only-binary=:all: -r requirements-notebook.txt -d wheelhouse

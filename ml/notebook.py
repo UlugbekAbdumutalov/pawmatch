@@ -15,6 +15,22 @@ oxford=oxford[oxford.index('import argparse'):oxford.index("if __name__")].repla
 
 setup="""from pathlib import Path
 import json, time, os, shutil, zipfile
+import sys, subprocess, importlib.util
+
+# The optional Linux wheelhouse is attached to the public Kaggle assets dataset.
+# Use it only when the runtime is missing the core CPU packages.
+missing=[name for name in ('numpy','PIL','onnxruntime') if importlib.util.find_spec(name) is None]
+if missing:
+    kaggle_input=Path('/kaggle/input')
+    wheel=next(kaggle_input.glob('**/onnxruntime-*.whl'),None) if kaggle_input.exists() else None
+    if wheel is None:
+        raise RuntimeError('Install the CPU dependencies in requirements-notebook.txt or attach the matching public Linux wheelhouse.')
+    requirements=wheel.parent/'requirements-notebook.txt'
+    if not requirements.is_file():
+        requirements=wheel.parent.parent/'requirements-notebook.txt'
+    if not requirements.is_file():
+        raise RuntimeError('The wheelhouse input must contain requirements-notebook.txt.')
+    subprocess.run([sys.executable,'-m','pip','install','--no-index','--find-links',str(wheel.parent),'-r',str(requirements)],check=True)
 import numpy as np
 import onnxruntime as ort
 from PIL import Image, ImageOps, ImageEnhance

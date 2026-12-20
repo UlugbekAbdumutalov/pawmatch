@@ -11,8 +11,8 @@
 | Official rules and host discussion | Verified from Kaggle Rules, Overview, Data, host/staff discussions and documentation; see COMPETITION_RULES.md |
 | Primary historical benchmark | Completed locally, 10,562 retained profiles, 1,055 final queries; visual alpha 1 selected |
 | Public live test URL | PENDING Cloudflare account sign-in; isolated deployment rehearsal and dry-run passed |
-| Public GitHub repository | Public repository created: https://github.com/UlugbekAbdumutalov/pawmatch; source push and link check pending |
-| Public Kaggle notebook | PENDING rule review and owner attachment |
+| Public GitHub repository | Public source published: https://github.com/UlugbekAbdumutalov/pawmatch |
+| Public Kaggle notebook | PENDING Kaggle account authorization and public notebook publication |
 | YouTube URL | PENDING YouTube account connection and upload; final narrated MP4 completed |
 | Human review, device and hosted cost evidence | PENDING |
 | Submission status | PENDING owner rule acceptance, final writeup review and direct submission |

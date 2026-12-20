@@ -1,0 +1,4 @@
+# Preserve the exact bytes of assets whose SHA-256 digests are pinned.
+src/catalog.json -text
+public/model/gallery.json -text
+public/model/encoder.onnx -text

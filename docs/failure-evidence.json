@@ -1,5 +1,5 @@
 {
-  "browser": "159.0.4402.55",
+  "browser": "159.0.4402.72",
   "checks": [
     "Unsupported HEIC, corrupted JPEG, oversized dimensions and file size rejected",
     "Remove photo and manual browse remain available",

@@ -8,6 +8,8 @@ Readable official sources checked 20 December 2026:
 - https://developers.cloudflare.com/workers/platform/pricing/
 - https://developers.cloudflare.com/workers/platform/limits/
 - https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/
+- https://developers.cloudflare.com/workers/static-assets/headers/ (explicit MIME and caching controls).
+- https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/ (network throttling).
 - https://developers.cloudflare.com/d1/platform/pricing/
 - https://www.robots.ox.ac.uk/~vgg/data/pets/ (Oxford-IIIT data, CC BY-SA 4.0, breed annotations and ownership caveat).
 - Commons file metadata and source pages in public/photos/manifest.json. Local contact sheet inspected. No PetFinder.my runtime requests.

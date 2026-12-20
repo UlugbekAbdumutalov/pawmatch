@@ -1,16 +1,16 @@
 {
   "environment": "Edge desktop headless, viewport mobile emulation; local Workers/D1; CDP slow initial homepage only, 100ms latency, 200000 bytes/s download and 93750 bytes/s upload",
-  "browser": "159.0.4402.55",
+  "browser": "159.0.4402.72",
   "initial": {
-    "headingMs": 833.5640999999999,
+    "headingMs": 804.6284,
     "paints": [
       {
         "name": "first-paint",
-        "ms": 960
+        "ms": 920
       },
       {
         "name": "first-contentful-paint",
-        "ms": 960
+        "ms": 920
       }
     ],
     "responses": 6,
@@ -44,14 +44,14 @@
     ]
   },
   "host": {
-    "coldMatchingMs": 1415.8535000000002,
-    "warmMatchingMs": 872.3993999999993,
+    "coldMatchingMs": 1401.58,
+    "warmMatchingMs": 853.7424000000001,
     "responses": 24,
-    "bodyBytes": 9542459,
+    "bodyBytes": 9542452,
     "modelResponses": [
       {
         "url": "/model/manifest.json",
-        "bytes": 950
+        "bytes": 947
       },
       {
         "url": "/model/gallery.json",
@@ -63,7 +63,7 @@
       },
       {
         "url": "/model/wasm/ort-wasm-simd-threaded.mjs",
-        "bytes": 8475
+        "bytes": 8476
       },
       {
         "url": "/model/wasm/ort-wasm-simd-threaded.wasm",
@@ -104,12 +104,12 @@
         "bytes": 76943
       },
       {
-        "url": "/photos/dog-02.jpg",
-        "bytes": 116962
-      },
-      {
         "url": "/photos/cat-02.jpg",
         "bytes": 90717
+      },
+      {
+        "url": "/photos/dog-02.jpg",
+        "bytes": 116962
       },
       {
         "url": "/fonts/source.woff2",
@@ -121,7 +121,7 @@
       },
       {
         "url": "/model/manifest.json",
-        "bytes": 950
+        "bytes": 947
       },
       {
         "url": "/model/gallery.json",
@@ -137,7 +137,7 @@
       },
       {
         "url": "/model/wasm/ort-wasm-simd-threaded.mjs",
-        "bytes": 8475
+        "bytes": 8476
       },
       {
         "url": "/model/wasm/ort-wasm-simd-threaded.wasm",
@@ -181,17 +181,17 @@
       },
       {
         "url": "/api/cards",
-        "bytes": 92
+        "bytes": 93
       },
       {
         "url": "/api/cards/[id]",
-        "bytes": 521
+        "bytes": 515
       }
     ]
   },
   "guest": {
     "responses": 11,
-    "bodyBytes": 330786,
+    "bodyBytes": 330771,
     "modelResponses": [],
     "responsesByPath": [
       {
@@ -208,7 +208,11 @@
       },
       {
         "url": "/api/cards/[id]",
-        "bytes": 524
+        "bytes": 518
+      },
+      {
+        "url": "/photos/cat-01.jpg",
+        "bytes": 179242
       },
       {
         "url": "/fonts/source.woff2",
@@ -219,24 +223,20 @@
         "bytes": 36444
       },
       {
-        "url": "/photos/cat-01.jpg",
-        "bytes": 179242
-      },
-      {
         "url": "/api/cards/[id]/gifts",
-        "bytes": 110
+        "bytes": 109
       },
       {
         "url": "/api/demo/gifts/[id]/confirm",
-        "bytes": 108
+        "bytes": 107
       },
       {
         "url": "/api/gifts/[id]",
-        "bytes": 185
+        "bytes": 184
       },
       {
         "url": "/api/cards/[id]",
-        "bytes": 586
+        "bytes": 580
       }
     ]
   }

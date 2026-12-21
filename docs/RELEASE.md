@@ -1,4 +1,4 @@
-# Competition release — local preparation
+# Competition release — verified deployment
 
 | Item | Status |
 |---|---|
@@ -13,7 +13,7 @@
 | Public live test URL | Deployed and verified over HTTPS: https://pawmatch-competition.pawmatch-birthday-post.workers.dev; seven asset checks, fresh photo, two guests, RM30 and redaction passed |
 | Public GitHub repository | Public source published: https://github.com/UlugbekAbdumutalov/pawmatch |
 | Public Kaggle notebook | PENDING Kaggle credential; OAuth exchange returned HTTP 403, complete upload kit and offline dependency wheels ready |
-| YouTube URL | Published unlisted on YouTube; anonymous metadata verified: (unlisted URL retained in the owner submission copy) |
+| YouTube URL | Published unlisted on YouTube; anonymous metadata verified: (unlisted link retained in the owner submission copy) |
 | Human review and physical device | PENDING; browser mobile emulation and hosted test passed; D1 usage snapshot and documented free-tier model recorded |
 | Submission status | PENDING owner rule acceptance, final writeup review and direct submission |
 

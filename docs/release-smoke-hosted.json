@@ -1,0 +1,41 @@
+{
+  "origin": "https://pawmatch-competition.pawmatch-birthday-post.workers.dev",
+  "environment": "hosted",
+  "assets": {
+    "/assets/index-BqMv394W.js": {
+      "mime": "application/javascript",
+      "cache": "public, max-age=31536000, immutable"
+    },
+    "/model/encoder.onnx": {
+      "mime": "application/octet-stream",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/model/wasm/ort-wasm-simd-threaded.wasm": {
+      "mime": "application/wasm",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/photos/cat-01.jpg": {
+      "mime": "image/jpeg",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/model/fixtures/cat-01.png": {
+      "mime": "image/png",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/fonts/source.woff2": {
+      "mime": "font/woff2",
+      "cache": "public, max-age=0, must-revalidate"
+    },
+    "/primary-metrics.json": {
+      "mime": "application/json",
+      "cache": "public, max-age=0, must-revalidate"
+    }
+  },
+  "checks": [
+    "Static assets have the expected MIME types.",
+    "Fresh permitted photo matched locally and the host created a disposable card.",
+    "Separate guest sessions created two stamps and the host saw RM30 after refresh.",
+    "The disposable card was redacted and its public route revoked."
+  ],
+  "freshPhotoJourneyMs": 23849
+}

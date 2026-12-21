@@ -1,6 +1,6 @@
 # Deployment plan — public release authorized
 
-Local build uses Worker static assets plus D1. The official competition requirements have been verified and the owner authorized public deployment. The remaining dependency is the Cloudflare account OAuth sign-in. Create an isolated D1 database under the owner’s confirmed free Workers account:
+Local build uses Worker static assets plus D1. The official competition requirements have been verified and the owner authorized public deployment. Cloudflare account OAuth sign-in succeeded. The isolated `pawmatch-competition` production D1 database was created under the authorized account without a billing-plan change. To reproduce the setup in a new free-capable account:
 
 ```sh
 npx wrangler login
@@ -24,4 +24,4 @@ Back up the demo DB securely before migrations and verify restoration in a separ
 
 Monitor requests, CPU time, D1 reads/writes/storage, errors, and uptime through judging. Static asset file limit is 25 MiB, Workers Free dynamic request limit 100,000/day and CPU budget 10 ms/invocation as checked 20 December 2026. D1 limits are listed in docs/ECONOMICS.md. Excess free quota can interrupt dynamic paths. Choose a budget only with owner authorization. Do not enable paid scaling automatically.
 
-No external Cloudflare resource has been created yet because the account is not authenticated. The clean local production-config dry-run and narrow smoke test succeeded. Once authenticated, use a separate generated production config with the live D1 identifier and keep the zero-ID local config for fresh clone development.
+The Worker was deployed at https://pawmatch-competition.pawmatch-birthday-post.workers.dev using a newly created APAC D1 database and an account-specific ignored production configuration. Both migrations succeeded. Cloudflare initially required subdomain registration and certificate provisioning; the final HTTPS smoke passed four groups, with seven asset MIME and cache checks. The disposable test card was redacted and its access route returned 404. The production config and account identifiers remain private. Current plan billing could not be independently read because the subscription endpoint returned 403; no upgrade or paid feature was enabled.

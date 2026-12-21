@@ -14,4 +14,4 @@ All shelters, profiles and gifts shown are fictional; no actual money is charged
 
 Project source: https://github.com/UlugbekAbdumutalov/pawmatch
 
-Live test URL and public Kaggle notebook link will be added after hosting and account authorization.
+The verified live test URL is https://pawmatch-competition.pawmatch-birthday-post.workers.dev. The public Kaggle notebook link awaits account authorization. The approved YouTube description remains as published.

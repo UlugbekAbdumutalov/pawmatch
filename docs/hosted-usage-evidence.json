@@ -1,0 +1,13 @@
+{
+  "worker_url": "https://pawmatch-competition.pawmatch-birthday-post.workers.dev",
+  "deployment_version": "018275cc-1a55-4c3b-b82d-73fb7f3bc302",
+  "d1_region": "APAC",
+  "tables": 6,
+  "storage_kb": 90.1,
+  "read_queries_24h": 98,
+  "write_queries_24h": 25,
+  "rows_read_24h": 257,
+  "rows_written_24h": 75,
+  "billing_subscription_check": "unavailable: HTTP 403; no paid upgrade performed",
+  "sample_scope": "Database setup, smoke and all observed database activity; no per-user cost or charged invoice inferred."
+}

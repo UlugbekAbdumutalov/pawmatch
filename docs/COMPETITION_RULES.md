@@ -17,7 +17,7 @@ Sources: [Kaggle Rules](https://www.kaggle.com/competitions/petfinder-ai-fur-goo
 |---|---|
 | English Writeup, no more than 1,500 words | SUBMISSION.md, currently within the limit; public links must be inserted |
 | Cover and screenshots | Actual postcard PNG and tested responsive views in screenshots/ |
-| YouTube walkthrough, maximum three minutes | demo-final.mp4, 99.48 seconds, genuine app footage with narration and captions; unlisted YouTube walkthrough published and verified for link access |
+| YouTube walkthrough, maximum three minutes | demo-redesign-narrated.mp4, 114.79 seconds, genuine app footage with narration and captions; unlisted YouTube walkthrough published and verified for link access |
 | Public end-to-end notebook in Project Files | notebooks/PawMatch.ipynb and public-only input bundle; local full and offline modes passed, Public Kaggle notebook https://www.kaggle.com/code/ulugbekabdumutalov/pawmatch-the-birthday-post; version 4 completed all cells and exactly reproduced the historical evaluation. Dataset version 2 includes nine Linux CPU wheels |
 | Public live project with fresh inputs | Live Worker/D1 at https://pawmatch-competition.pawmatch-birthday-post.workers.dev; verified fresh photo, two independent guest gifts and secure redaction |
 | Public GitHub system source | Dedicated public repository at https://github.com/UlugbekAbdumutalov/pawmatch; public source published and cloned anonymously |

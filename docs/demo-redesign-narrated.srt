@@ -1,0 +1,55 @@
+1
+00:00:00,250 --> 00:00:05,410
+Imagine sharing your pet’s birthday with a shelter. That’s the idea behind PawMatch.
+
+2
+00:00:06,217 --> 00:00:11,857
+From the homepage, anyone can make a postcard. Let’s try it with Milo, our example cat.
+
+3
+00:00:12,717 --> 00:00:19,177
+First, choose the occasion and enter your pet’s details. You can add a photo, which stays on your device.
+
+4
+00:00:19,983 --> 00:00:27,163
+Now the AI compares Milo’s appearance with the shelter portraits. Here are three suggested matches. I’ll choose Kaya.
+
+5
+00:00:27,983 --> 00:00:33,743
+Next, review the postcard and add a dedication for Kaya and the other cats at Rain Tree House.
+
+6
+00:00:34,550 --> 00:00:40,450
+The card is ready, with zero gifts to start. Copy the invitation link and send it to friends.
+
+7
+00:00:41,250 --> 00:00:46,650
+Here’s what a friend sees. They select twenty ringgit and choose the sardine tin as their stamp.
+
+8
+00:00:49,150 --> 00:00:57,000
+After reviewing the gift, they confirm. The stamp appears right away. This is a simulation, so no money changes hands.
+
+9
+00:00:57,817 --> 00:01:05,547
+A second friend opens the same invitation on a phone. They choose ten ringgit and the sunny window. Now there are two stamps.
+
+10
+00:01:08,317 --> 00:01:15,277
+Back in the host’s account, both gifts are still there: thirty ringgit in total. We can download the finished postcard.
+
+11
+00:01:16,083 --> 00:01:23,213
+There’s also a transparent fee breakdown. In this example, the estimated remainder is twenty-seven ringgit and ten sen.
+
+12
+00:01:24,017 --> 00:01:37,197
+We evaluated the visual ranking on held-out queries from historical pet profiles. It scored zero point five eight two, versus zero point four nine six for color matching alone. This measures coat relevance.
+
+13
+00:01:38,017 --> 00:01:46,157
+The model runs on the visitor’s device, keeping infrastructure needs small. The cost page shows how a hypothetical campaign could work.
+
+14
+00:01:46,983 --> 00:01:54,203
+That’s PawMatch: a celebration, a shared keepsake, and a new way to discover a shelter. Try the live demo.

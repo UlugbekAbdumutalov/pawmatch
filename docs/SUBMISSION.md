@@ -2,7 +2,7 @@
 
 **A shared birthday postcard connects pets, friends and a shelter care fund.**
 
-Public demo: https://pawmatch-competition.pawmatch-birthday-post.workers.dev · Public source: https://github.com/UlugbekAbdumutalov/pawmatch · Public notebook: https://www.kaggle.com/code/ulugbekabdumutalov/pawmatch-the-birthday-post · Unlisted YouTube walkthrough: (unlisted URL retained in the owner submission copy)
+Public demo: https://pawmatch-competition.pawmatch-birthday-post.workers.dev · Public source: https://github.com/UlugbekAbdumutalov/pawmatch · Public notebook: https://www.kaggle.com/code/ulugbekabdumutalov/pawmatch-the-birthday-post · Unlisted YouTube walkthrough: https://www.youtube.com/watch?v=STZqlyQfheQ
 
 ## The occasion
 

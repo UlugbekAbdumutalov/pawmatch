@@ -14,3 +14,5 @@
 - Completed the primary historical training-only benchmark and 15-cell notebook, reviewed eight duplicate pairs and ten retrieval miss examples privately, updated the deployed model selection and Methods page, reran the browser QA and recorded the 99.48-second updated demonstration.
 
 - Release preparation: rendered and reviewed official competition pages, implemented and tested edge network/session abuse protection, produced the 99.48-second video with local Windows text-to-speech narration and a timed subtitle file. GitHub publication was explicitly authorized and completed; the repository includes original source and approved public assets. The separate Kaggle upload kit and Linux wheels were assembled, and the portable public notebook mode reran successfully. Human review sign-off remains pending.
+
+- Final UI redesign with original cat icons and purple palette; real desktop and mobile footage edited with FFmpeg, English neural narration via Edge TTS (Andrew), original programmatic instrumental score and timed captions. The owner approved the final 114.79-second upload.

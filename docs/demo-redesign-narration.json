@@ -1,0 +1,86 @@
+[
+  {
+    "scene": "000",
+    "start": 0,
+    "duration": 5.966666666666667,
+    "speech": "Imagine sharing your pet’s birthday with a shelter. That’s the idea behind PawMatch."
+  },
+  {
+    "scene": "001",
+    "start": 5.966666666666667,
+    "duration": 6.5,
+    "speech": "From the homepage, anyone can make a postcard. Let’s try it with Milo, our example cat."
+  },
+  {
+    "scene": "002",
+    "start": 12.466666666666667,
+    "duration": 7.266666666666667,
+    "speech": "First, choose the occasion and enter your pet’s details. You can add a photo, which stays on your device."
+  },
+  {
+    "scene": "003",
+    "start": 19.733333333333334,
+    "duration": 8.0,
+    "speech": "Now the AI compares Milo’s appearance with the shelter portraits. Here are three suggested matches. I’ll choose Kaya."
+  },
+  {
+    "scene": "004",
+    "start": 27.733333333333334,
+    "duration": 6.566666666666666,
+    "speech": "Next, review the postcard and add a dedication for Kaya and the other cats at Rain Tree House."
+  },
+  {
+    "scene": "005",
+    "start": 34.3,
+    "duration": 6.7,
+    "speech": "The card is ready, with zero gifts to start. Copy the invitation link and send it to friends."
+  },
+  {
+    "scene": "006",
+    "start": 41.0,
+    "duration": 7.9,
+    "speech": "Here’s what a friend sees. They select twenty ringgit and choose the sardine tin as their stamp."
+  },
+  {
+    "scene": "007",
+    "start": 48.9,
+    "duration": 8.666666666666666,
+    "speech": "After reviewing the gift, they confirm. The stamp appears right away. This is a simulation, so no money changes hands."
+  },
+  {
+    "scene": "008",
+    "start": 57.56666666666666,
+    "duration": 10.5,
+    "speech": "A second friend opens the same invitation on a phone. They choose ten ringgit and the sunny window. Now there are two stamps."
+  },
+  {
+    "scene": "009",
+    "start": 68.06666666666666,
+    "duration": 7.766666666666667,
+    "speech": "Back in the host’s account, both gifts are still there: thirty ringgit in total. We can download the finished postcard."
+  },
+  {
+    "scene": "010",
+    "start": 75.83333333333333,
+    "duration": 7.933333333333334,
+    "speech": "There’s also a transparent fee breakdown. In this example, the estimated remainder is twenty-seven ringgit and ten sen."
+  },
+  {
+    "scene": "011",
+    "start": 83.76666666666667,
+    "duration": 14.0,
+    "speech": "We evaluated the visual ranking on held-out queries from historical pet profiles. It scored zero point five eight two, versus zero point four nine six for color matching alone. This measures coat relevance."
+  },
+  {
+    "scene": "012",
+    "start": 97.76666666666667,
+    "duration": 8.966666666666667,
+    "speech": "The model runs on the visitor’s device, keeping infrastructure needs small. The cost page shows how a hypothetical campaign could work."
+  },
+  {
+    "scene": "999",
+    "start": 106.73333333333333,
+    "duration": 8.033333333333333,
+    "speech": "That’s PawMatch: a celebration, a shared keepsake, and a new way to discover a shelter. Try the live demo."
+  }
+]

@@ -2,7 +2,7 @@
 
 **A shared birthday postcard connects pets, friends and a shelter care fund.**
 
-Public demo: https://pawmatch-competition.pawmatch-birthday-post.workers.dev · Public source: https://github.com/UlugbekAbdumutalov/pawmatch · PENDING public notebook · Unlisted YouTube walkthrough: verified; link in the owner submission copy
+Public demo: https://pawmatch-competition.pawmatch-birthday-post.workers.dev · Public source: https://github.com/UlugbekAbdumutalov/pawmatch · Public notebook: https://www.kaggle.com/code/ulugbekabdumutalov/pawmatch-the-birthday-post · Unlisted YouTube walkthrough: (unlisted URL retained in the owner submission copy)
 
 ## The occasion
 
@@ -47,5 +47,7 @@ With a real provider, a participating shelter would need to verify its organizat
 ## Cost and what impact still needs evidence
 
 Consider 1,000 monthly active people, including 50 hosts and 200 distinct guests. With hypothetical 20% completion and an RM20 gift, forty completed gifts would total RM800. A reference rate of 3% plus RM1 per successful charge produces RM64 in fees and RM736 before hosting or reversals. At 5% and 35% completion, the corresponding illustrative remainders are RM184 and RM1,288. The editable economics model also handles zero gifts and negative net contribution.
+
+An independent Kaggle CPU run reproduced every reported primary ranking metric and split count exactly.
 
 The client encoder is approximately 6.08 MB, with an additional 11.21 MB WASM runtime, loaded only for matching. Guests do not download it. Static assets and modest dynamic activity are designed for Workers and D1 free quotas, with a paid minimum of USD5 per month if approved. The owner would cover hosting. The hosted HTTPS smoke verified fresh-photo matching, two independent guest gifts, RM30 reconciliation and redaction. The cold fresh-photo journey took 23.8 seconds. A post-test D1 snapshot showed 257 rows read, 75 written and 90.1 kB stored in its first 24-hour counters. No paid plan change was made; the account subscription read was unavailable, so the cost model uses documented Free allowances rather than a claimed invoice. Real conversion, real provider fees and the incremental value of matching require an independently consented study. PawMatch makes that uncertainty explicit while offering a tangible postcard and a testable, low-cost local prototype.

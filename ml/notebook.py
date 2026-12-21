@@ -17,12 +17,36 @@ setup="""from pathlib import Path
 import json, time, os, shutil, zipfile
 import sys, subprocess, importlib.util
 
-# The optional Linux wheelhouse is attached to the public Kaggle assets dataset.
-# Use it only when the runtime is missing the core CPU packages.
+kaggle=Path('/kaggle/input')
+
+def mounted_asset_roots():
+    roots=[kaggle/'pawmatch-notebook-assets']
+    owners=kaggle/'datasets'
+    if owners.is_dir():
+        roots.extend(owner/'pawmatch-notebook-assets' for owner in owners.iterdir() if owner.is_dir())
+    return [root for root in roots if root.is_dir()]
+
+def bounded_input_roots():
+    if not kaggle.is_dir():
+        return []
+    # Search only input wrappers, never the competition's large image directories.
+    excluded={'train_images','test_images','train_metadata','test_metadata','train_sentiment','test_sentiment','train','test','photos','model','public','src','docs','wheelhouse'}
+    roots=[kaggle]
+    frontier=[kaggle]
+    for _ in range(4):
+        children=[]
+        for root in frontier:
+            children.extend(item for item in root.iterdir() if item.name.lower() not in excluded and item.is_dir())
+        roots.extend(children)
+        frontier=children
+    return roots
+
+# When the Kaggle runtime is missing the core packages, use matching offline wheels.
 missing=[name for name in ('numpy','PIL','onnxruntime') if importlib.util.find_spec(name) is None]
 if missing:
-    kaggle_input=Path('/kaggle/input')
-    wheel=next(kaggle_input.glob('**/onnxruntime-*.whl'),None) if kaggle_input.exists() else None
+    wheel=next((file for root in mounted_asset_roots() for file in root.glob('onnxruntime-*.whl')),None)
+    if wheel is None:
+        wheel=next((file for root in bounded_input_roots() for file in root.glob('onnxruntime-*.whl')),None)
     if wheel is None:
         raise RuntimeError('Install the CPU dependencies in requirements-notebook.txt or attach the matching public Linux wheelhouse.')
     requirements=wheel.parent/'requirements-notebook.txt'
@@ -31,6 +55,7 @@ if missing:
     if not requirements.is_file():
         raise RuntimeError('The wheelhouse input must contain requirements-notebook.txt.')
     subprocess.run([sys.executable,'-m','pip','install','--no-index','--find-links',str(wheel.parent),'-r',str(requirements)],check=True)
+
 import numpy as np
 import onnxruntime as ort
 from PIL import Image, ImageOps, ImageEnhance
@@ -38,11 +63,23 @@ from PIL import Image, ImageOps, ImageEnhance
 ROOT=Path(os.environ.get('PAWMATCH_ASSET_DIR',str(Path.cwd())))
 if not (ROOT/'public/model/encoder.onnx').is_file() and (ROOT.parent/'public/model/encoder.onnx').is_file():
     ROOT=ROOT.parent
-kaggle=Path('/kaggle/input')
-mounted=next(kaggle.glob('**/public/model/encoder.onnx'),None) if kaggle.exists() else None
-archive=next(kaggle.glob('**/PawMatch-notebook-assets.zip'),None) if kaggle.exists() else None
 if not (ROOT/'public/model/encoder.onnx').is_file() or (kaggle.exists() and ROOT.resolve().is_relative_to(kaggle)):
-    source=ROOT if (ROOT/'public/model/encoder.onnx').is_file() else (mounted.parents[2] if mounted else None)
+    source=ROOT if (ROOT/'public/model/encoder.onnx').is_file() else None
+    archive=None
+    if source is None:
+        for candidate in mounted_asset_roots():
+            for path in (candidate,candidate/'PawMatch-notebook-assets'):
+                if (path/'public/model/encoder.onnx').is_file():
+                    source=path;break
+            if source is not None:break
+            zipped=candidate/'PawMatch-notebook-assets.zip'
+            if zipped.is_file():archive=zipped;break
+        if source is None and archive is None:
+            for candidate in bounded_input_roots():
+                if (candidate/'public/model/encoder.onnx').is_file():
+                    source=candidate;break
+                zipped=candidate/'PawMatch-notebook-assets.zip'
+                if zipped.is_file():archive=zipped;break
     ROOT=Path.cwd()/'pawmatch-notebook-work'
     ROOT.mkdir(exist_ok=True)
     if source:
@@ -66,21 +103,19 @@ primary_run="""def locate_adoption_input():
     # Detect the official training layout when mounted as approved Kaggle input.
     if not kaggle.exists():
         return None
-    candidates=set()
-    for csv_path in kaggle.glob('**/train/train.csv'):
-        candidate=csv_path.parent.parent
-        if (candidate/'train_images').is_dir() and any((candidate/f).is_file() for f in ['color_labels.csv','ColorLabels.csv','PetFinder-ColorLabels.csv']):
-            candidates.add(candidate)
+    def valid(root):
+        return ((root/'train/train.csv').is_file() or (root/'train.csv').is_file()) and (root/'train_images').is_dir() and any((root/f).is_file() for f in ['color_labels.csv','ColorLabels.csv','PetFinder-ColorLabels.csv'])
+    parents=[kaggle/'competitions'/'petfinder-ai-fur-good',kaggle/'petfinder-ai-fur-good',kaggle/'petfinder-adoption-prediction']
+    direct=[candidate for parent in parents for candidate in (parent,parent/'petfinder-adoption-prediction')]
+    candidates={candidate for candidate in direct if valid(candidate)}
     if not candidates:
-        for csv_path in kaggle.glob('**/train.csv'):
-            candidate=csv_path.parent
-            if (candidate/'train_images').is_dir() and any((candidate/f).is_file() for f in ['color_labels.csv','ColorLabels.csv','PetFinder-ColorLabels.csv']):
-                candidates.add(candidate)
+        candidates={candidate for candidate in bounded_input_roots() if valid(candidate)}
     if len(candidates)>1:
         raise ValueError('Multiple Adoption Prediction inputs found: set PAWMATCH_ADOPTION_PATH to the authorized one.')
     if candidates:
         return next(iter(candidates))
-    archives=list(kaggle.glob('**/petfinder-adoption-prediction.zip'))
+    archives=[candidate/'petfinder-adoption-prediction.zip' for candidate in direct+bounded_input_roots() if (candidate/'petfinder-adoption-prediction.zip').is_file()]
+    archives=list(set(archives))
     if len(archives)>1:
         raise ValueError('Multiple Adoption Prediction archives found: set PAWMATCH_ADOPTION_PATH.')
     return archives[0] if archives else None

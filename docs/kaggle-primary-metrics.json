@@ -1,0 +1,2145 @@
+{
+  "protocol": "Adoption Prediction historical different-pet coat relevance",
+  "seed": 20261220,
+  "random_repeats": 10,
+  "bootstrap_repeats": 1000,
+  "source": {
+    "training_csv": "train/train.csv",
+    "training_rows": 14993,
+    "training_images": 58311,
+    "csv_sha256": "589f0edc5cac690b64e123528025f7a5a571ffa096f620260187917b1c7c6e2b",
+    "color_dictionary_sha256": "63fe1ef79e344ed85c8b3595438ecbec434e793c5c74a65c6d6cb7f04d1c3f5e",
+    "breed_dictionary_sha256": "88d869b56a8325c2d5e3a9ebcd2c8faa2129b448c600f630b23fd1700a6e0d2a",
+    "color_dictionary": {
+      "1": "Black",
+      "2": "Brown",
+      "3": "Golden",
+      "4": "Yellow",
+      "5": "Cream",
+      "6": "Gray",
+      "7": "White"
+    },
+    "breed_dictionary_count": 307,
+    "input_format": "extracted directory",
+    "eligible_metadata": 11565
+  },
+  "metadata_exclusions": {
+    "unknown_quantity": 0,
+    "multi_animal": 3428,
+    "missing_or_ambiguous_profile_id": 0,
+    "missing_rescuer": 0,
+    "unknown_species": 0,
+    "invalid_colors": 0
+  },
+  "photo_scan": {
+    "listed_photos_for_eligible_metadata": 41723,
+    "profiles_without_training_photo": 235,
+    "undecodable_or_unreadable_photos": 0,
+    "decodable_photos": 41723,
+    "profiles_with_decodable_photo": 11330,
+    "first_usable_later_than_image_one": 0,
+    "near_identical_alternate_frames_skipped": 102,
+    "profiles_with_distinct_alternate": 8662,
+    "profiles_with_no_decodable_photo": 0,
+    "unparsed_image_names": 0,
+    "exact_reused_photos": 1127,
+    "exact_cross_profile_edges": 619,
+    "exact_within_profile_repeats": 508,
+    "near_cross_profile_horizontal_candidates": 214,
+    "near_cross_profile_confirmed_edges": 118,
+    "near_cross_profile_rejected_edges": 96
+  },
+  "duplicate_clusters": {
+    "multi_profile_clusters": 347,
+    "profiles_removed": 768,
+    "cross_rescuer_clusters": 78,
+    "cross_species_clusters": 0,
+    "largest_cluster": 7
+  },
+  "post_dedup_profiles": 10562,
+  "cpu_cap_requested": 0,
+  "sampled_profiles": 10562,
+  "splits": {
+    "development": {
+      "profiles": 7400,
+      "rescuers": 2803,
+      "species": {
+        "dog": 4304,
+        "cat": 3096
+      },
+      "known_primary_breed": 3251,
+      "distinct_alternate_photo": 5587
+    },
+    "final": {
+      "profiles": 3162,
+      "rescuers": 1240,
+      "species": {
+        "dog": 1703,
+        "cat": 1459
+      },
+      "known_primary_breed": 1477,
+      "distinct_alternate_photo": 2401
+    },
+    "development_queries": {
+      "profiles": 2508,
+      "rescuers": 823,
+      "species": {
+        "dog": 1587,
+        "cat": 921
+      },
+      "known_primary_breed": 997,
+      "distinct_alternate_photo": 1837
+    },
+    "development_gallery": {
+      "profiles": 4892,
+      "rescuers": 1980,
+      "species": {
+        "dog": 2717,
+        "cat": 2175
+      },
+      "known_primary_breed": 2254,
+      "distinct_alternate_photo": 3750
+    },
+    "final_queries": {
+      "profiles": 1055,
+      "rescuers": 373,
+      "species": {
+        "dog": 679,
+        "cat": 376
+      },
+      "known_primary_breed": 399,
+      "distinct_alternate_photo": 816
+    },
+    "final_gallery": {
+      "profiles": 2107,
+      "rescuers": 867,
+      "species": {
+        "dog": 1024,
+        "cat": 1083
+      },
+      "known_primary_breed": 1078,
+      "distinct_alternate_photo": 1585
+    }
+  },
+  "coat_color_prevalence_development": {
+    "Black": 0.4586486486486486,
+    "Brown": 0.45932432432432435,
+    "Golden": 0.11378378378378379,
+    "Yellow": 0.10094594594594594,
+    "Cream": 0.15432432432432433,
+    "Gray": 0.11729729729729729,
+    "White": 0.47040540540540543
+  },
+  "common_color_rule": "Development prevalence >=20%; query with any uncommon label is uncommon.",
+  "selection": {
+    "alpha": 1,
+    "best_dev_alpha": 1,
+    "best_dev_ndcg3": 0.5743952988472977,
+    "color_dev_ndcg3": 0.49412491412387116,
+    "selected_dev_ndcg3": 0.5743952988472977,
+    "rule": "Development visual contribution cleared the practical gain and paired interval rules; simplest method within 0.005 of best."
+  },
+  "development": {
+    "11": {
+      "candidate_size": 11,
+      "queries_requested": 2508,
+      "gallery_profiles": 4892,
+      "queries_scored": 2508,
+      "counts": {
+        "zero_ideal": 43
+      },
+      "metrics": {
+        "random": {
+          "queries": 2508,
+          "ndcg_support": 2465,
+          "ndcg3": 0.4509350744011846,
+          "precision3_all": 0.31120414673046254,
+          "precision3_eligible": 0.31663286004056795,
+          "breed_ndcg_support": 595,
+          "breed_ndcg3": 0.40568382489016974,
+          "coverage": 0.7803965658217498,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1554,
+              "ndcg3": 0.4541704006566042,
+              "precision3_all": 0.34866624658685147,
+              "precision3_eligible": 0.35607035607035603,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.22955816837850304
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 911,
+              "ndcg3": 0.4454161973419948,
+              "precision3_all": 0.24665218964893235,
+              "precision3_eligible": 0.24935967800951336,
+              "breed_ndcg_support": 579,
+              "breed_ndcg3": 0.4105508551219257
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1551,
+              "ndcg3": 0.4734470787882102,
+              "precision3_all": 0.3965443228160549,
+              "precision3_eligible": 0.3970556630131098,
+              "breed_ndcg_support": 261,
+              "breed_ndcg3": 0.41220731361872903
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 914,
+              "ndcg3": 0.41273363150810294,
+              "precision3_all": 0.1724258289703316,
+              "precision3_eligible": 0.18016046681254558,
+              "breed_ndcg_support": 334,
+              "breed_ndcg3": 0.40058612860827164
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.45133545969533256,
+              "precision3_all": 0.28248175182481755,
+              "precision3_eligible": 0.28248175182481755,
+              "breed_ndcg_support": 48,
+              "breed_ndcg3": 0.36648640246689107
+            }
+          }
+        },
+        "0": {
+          "queries": 2508,
+          "ndcg_support": 2465,
+          "ndcg3": 0.49412491412387116,
+          "precision3_all": 0.34237107921318444,
+          "precision3_eligible": 0.34834347532116294,
+          "breed_ndcg_support": 595,
+          "breed_ndcg3": 0.39514062011485024,
+          "coverage": 0.7025756336876533,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1554,
+              "ndcg3": 0.49597579644353257,
+              "precision3_all": 0.3801722327242176,
+              "precision3_eligible": 0.3882453882453882,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.125
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 911,
+              "ndcg3": 0.49096764614938837,
+              "precision3_all": 0.27723488961273973,
+              "precision3_eligible": 0.2802780826930113,
+              "breed_ndcg_support": 579,
+              "breed_ndcg3": 0.40260564588659054
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1551,
+              "ndcg3": 0.5216907104932116,
+              "precision3_all": 0.4327108821635544,
+              "precision3_eligible": 0.4332688588007737,
+              "breed_ndcg_support": 261,
+              "breed_ndcg3": 0.39556958615952215
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 914,
+              "ndcg3": 0.44734750693694886,
+              "precision3_all": 0.19546247818499127,
+              "precision3_eligible": 0.20423048869438368,
+              "breed_ndcg_support": 334,
+              "breed_ndcg3": 0.39480541012185816
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.5283611697538917,
+              "precision3_all": 0.340632603406326,
+              "precision3_eligible": 0.340632603406326,
+              "breed_ndcg_support": 48,
+              "breed_ndcg3": 0.3720388183852516
+            }
+          }
+        },
+        "0.25": {
+          "queries": 2508,
+          "ndcg_support": 2465,
+          "ndcg3": 0.5103856673288255,
+          "precision3_all": 0.35446570972886765,
+          "precision3_eligible": 0.36064908722109534,
+          "breed_ndcg_support": 595,
+          "breed_ndcg3": 0.40767962778519345,
+          "coverage": 0.7015535568274734,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1554,
+              "ndcg3": 0.5132760292885338,
+              "precision3_all": 0.39550514597773573,
+              "precision3_eligible": 0.4039039039039039,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.1875
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 911,
+              "ndcg3": 0.5054552364996415,
+              "precision3_all": 0.2837495475931958,
+              "precision3_eligible": 0.2868642517380169,
+              "breed_ndcg_support": 579,
+              "breed_ndcg3": 0.4137640389156997
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1551,
+              "ndcg3": 0.5372713132618819,
+              "precision3_all": 0.4475209272376046,
+              "precision3_eligible": 0.4480980012894907,
+              "breed_ndcg_support": 261,
+              "breed_ndcg3": 0.4047565515047589
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 914,
+              "ndcg3": 0.46476243227174635,
+              "precision3_all": 0.2031413612565445,
+              "precision3_eligible": 0.212253829321663,
+              "breed_ndcg_support": 334,
+              "breed_ndcg3": 0.40996382811211995
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.5392799481842689,
+              "precision3_all": 0.3527980535279805,
+              "precision3_eligible": 0.3527980535279805,
+              "breed_ndcg_support": 48,
+              "breed_ndcg3": 0.3750133154872855
+            }
+          }
+        },
+        "0.5": {
+          "queries": 2508,
+          "ndcg_support": 2465,
+          "ndcg3": 0.5342821406429165,
+          "precision3_all": 0.37320574162679426,
+          "precision3_eligible": 0.3797160243407708,
+          "breed_ndcg_support": 595,
+          "breed_ndcg3": 0.42055063092302464,
+          "coverage": 0.7005314799672936,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1554,
+              "ndcg3": 0.5402943848457091,
+              "precision3_all": 0.41503885738290275,
+              "precision3_eligible": 0.42385242385242383,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.3913662191964322
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 911,
+              "ndcg3": 0.5240263475681198,
+              "precision3_all": 0.30112196887441184,
+              "precision3_eligible": 0.30442736919136476,
+              "breed_ndcg_support": 579,
+              "breed_ndcg3": 0.4213571086218597
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1551,
+              "ndcg3": 0.5651014591307382,
+              "precision3_all": 0.4730628890319812,
+              "precision3_eligible": 0.4736728992048141,
+              "breed_ndcg_support": 261,
+              "breed_ndcg3": 0.40706408589519133
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 914,
+              "ndcg3": 0.4819837128807596,
+              "precision3_all": 0.2108202443280977,
+              "precision3_eligible": 0.22027716994894236,
+              "breed_ndcg_support": 334,
+              "breed_ndcg3": 0.43108951790585265
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.5564542174888212,
+              "precision3_all": 0.35766423357664234,
+              "precision3_eligible": 0.35766423357664234,
+              "breed_ndcg_support": 48,
+              "breed_ndcg3": 0.41235168960287777
+            }
+          }
+        },
+        "0.75": {
+          "queries": 2508,
+          "ndcg_support": 2465,
+          "ndcg3": 0.568215727530181,
+          "precision3_all": 0.4065656565656566,
+          "precision3_eligible": 0.41365787694388095,
+          "breed_ndcg_support": 595,
+          "breed_ndcg3": 0.4390761378412007,
+          "coverage": 0.7031888798037612,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1554,
+              "ndcg3": 0.5774037098614757,
+              "precision3_all": 0.45683679899180846,
+              "precision3_eligible": 0.46653796653796653,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.5625
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 911,
+              "ndcg3": 0.5525427038827254,
+              "precision3_all": 0.3199420919290626,
+              "precision3_eligible": 0.3234540797658251,
+              "breed_ndcg_support": 579,
+              "breed_ndcg3": 0.4356654611666916
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1551,
+              "ndcg3": 0.6038546083573493,
+              "precision3_all": 0.5162051942476926,
+              "precision3_eligible": 0.5168708360197721,
+              "breed_ndcg_support": 261,
+              "breed_ndcg3": 0.4246548362973764
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 914,
+              "ndcg3": 0.5077388083147129,
+              "precision3_all": 0.22827225130890053,
+              "precision3_eligible": 0.23851203501094093,
+              "breed_ndcg_support": 334,
+              "breed_ndcg3": 0.4503454782691593
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.6017575586208707,
+              "precision3_all": 0.3965936739659367,
+              "precision3_eligible": 0.3965936739659367,
+              "breed_ndcg_support": 48,
+              "breed_ndcg3": 0.38177073542871737
+            }
+          }
+        },
+        "1": {
+          "queries": 2508,
+          "ndcg_support": 2465,
+          "ndcg3": 0.5743952988472977,
+          "precision3_all": 0.41108452950558216,
+          "precision3_eligible": 0.41825557809330627,
+          "breed_ndcg_support": 595,
+          "breed_ndcg3": 0.4482577420919954,
+          "coverage": 0.7111610793131643,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1554,
+              "ndcg3": 0.5841050805458042,
+              "precision3_all": 0.46334803612686404,
+              "precision3_eligible": 0.4731874731874731,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.59375
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 911,
+              "ndcg3": 0.5578321805602734,
+              "precision3_all": 0.3210278682591386,
+              "precision3_eligible": 0.3245517746066593,
+              "breed_ndcg_support": 579,
+              "breed_ndcg3": 0.44423723064721465
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1551,
+              "ndcg3": 0.6104434591696468,
+              "precision3_all": 0.5245760892895471,
+              "precision3_eligible": 0.5252525252525253,
+              "breed_ndcg_support": 261,
+              "breed_ndcg3": 0.4475161610905276
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 914,
+              "ndcg3": 0.5132238583002915,
+              "precision3_all": 0.22652705061082024,
+              "precision3_eligible": 0.23668854850474105,
+              "breed_ndcg_support": 334,
+              "breed_ndcg3": 0.448837241018292
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.5871329673968467,
+              "precision3_all": 0.4038929440389294,
+              "precision3_eligible": 0.4038929440389294,
+              "breed_ndcg_support": 48,
+              "breed_ndcg3": 0.3380258392383248
+            }
+          }
+        }
+      },
+      "paired_ndcg_vs_color": {
+        "random": {
+          "delta": -0.04318983972268651,
+          "lo95": -0.05354659503401962,
+          "hi95": -0.032679005720274185,
+          "query_groups": 814,
+          "replicates": 1000
+        },
+        "0.25": {
+          "delta": 0.016260753204954397,
+          "lo95": 0.011317424466853236,
+          "hi95": 0.01996623480783079,
+          "query_groups": 814,
+          "replicates": 1000
+        },
+        "0.5": {
+          "delta": 0.040157226519045346,
+          "lo95": 0.03334120460722812,
+          "hi95": 0.04584982057761311,
+          "query_groups": 814,
+          "replicates": 1000
+        },
+        "0.75": {
+          "delta": 0.07409081340630987,
+          "lo95": 0.06284909073096814,
+          "hi95": 0.08360841356047183,
+          "query_groups": 814,
+          "replicates": 1000
+        },
+        "1": {
+          "delta": 0.0802703847234265,
+          "lo95": 0.06561670012365549,
+          "hi95": 0.09181067910165544,
+          "query_groups": 814,
+          "replicates": 1000
+        }
+      },
+      "paired_ndcg_vs_random": {
+        "0": {
+          "delta": 0.04318983972268651,
+          "lo95": 0.03332201857690716,
+          "hi95": 0.052009631330358755,
+          "query_groups": 814,
+          "replicates": 1000
+        },
+        "0.25": {
+          "delta": 0.05945059292764091,
+          "lo95": 0.048392939316586434,
+          "hi95": 0.06877414198496377,
+          "query_groups": 814,
+          "replicates": 1000
+        },
+        "0.5": {
+          "delta": 0.08334706624173185,
+          "lo95": 0.07272474579388172,
+          "hi95": 0.09271613773599263,
+          "query_groups": 814,
+          "replicates": 1000
+        },
+        "0.75": {
+          "delta": 0.11728065312899638,
+          "lo95": 0.10602000170269094,
+          "hi95": 0.12589581386390725,
+          "query_groups": 814,
+          "replicates": 1000
+        },
+        "1": {
+          "delta": 0.12346022444611299,
+          "lo95": 0.11119797326502602,
+          "hi95": 0.13317104574716263,
+          "query_groups": 814,
+          "replicates": 1000
+        }
+      }
+    },
+    "50": {
+      "candidate_size": 50,
+      "queries_requested": 2508,
+      "gallery_profiles": 4892,
+      "queries_scored": 2508,
+      "counts": {
+        "zero_ideal": 2
+      },
+      "metrics": {
+        "random": {
+          "queries": 2508,
+          "ndcg_support": 2506,
+          "ndcg3": 0.3273583783797648,
+          "precision3_all": 0.30257841573631045,
+          "precision3_eligible": 0.3028198989092844,
+          "breed_ndcg_support": 757,
+          "breed_ndcg3": 0.30606131492283356,
+          "coverage": 0.7799059689288634,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1585,
+              "ndcg3": 0.3360966758959992,
+              "precision3_all": 0.3390884268010922,
+              "precision3_eligible": 0.33951629863301785,
+              "breed_ndcg_support": 74,
+              "breed_ndcg3": 0.04110013479864807
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 921,
+              "ndcg3": 0.31232015735562635,
+              "precision3_all": 0.23966702859211,
+              "precision3_eligible": 0.23966702859211,
+              "breed_ndcg_support": 683,
+              "breed_ndcg3": 0.33476867558050516
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1553,
+              "ndcg3": 0.3580891722394712,
+              "precision3_all": 0.38443872075552693,
+              "precision3_eligible": 0.38443872075552693,
+              "breed_ndcg_support": 335,
+              "breed_ndcg3": 0.3177819329855214
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 953,
+              "ndcg3": 0.2772797604740734,
+              "precision3_all": 0.16945898778359508,
+              "precision3_eligible": 0.16981462049667717,
+              "breed_ndcg_support": 422,
+              "breed_ndcg3": 0.2967570328114581
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.3331856983901333,
+              "precision3_all": 0.29464720194647204,
+              "precision3_eligible": 0.29464720194647204,
+              "breed_ndcg_support": 60,
+              "breed_ndcg3": 0.2773252027493085
+            }
+          }
+        },
+        "0": {
+          "queries": 2508,
+          "ndcg_support": 2506,
+          "ndcg3": 0.37677382274005033,
+          "precision3_all": 0.364300903774588,
+          "precision3_eligible": 0.36459164671455174,
+          "breed_ndcg_support": 757,
+          "breed_ndcg3": 0.32105785733248676,
+          "coverage": 0.6886753883892068,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1585,
+              "ndcg3": 0.3947308269942409,
+              "precision3_all": 0.417559336273892,
+              "precision3_eligible": 0.4180862250262881,
+              "breed_ndcg_support": 74,
+              "breed_ndcg3": 0.04468342697814499
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 921,
+              "ndcg3": 0.3458706178074856,
+              "precision3_all": 0.27252985884907704,
+              "precision3_eligible": 0.27252985884907704,
+              "breed_ndcg_support": 683,
+              "breed_ndcg3": 0.3510017926856658
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1553,
+              "ndcg3": 0.4233983240509262,
+              "precision3_all": 0.4689847606782572,
+              "precision3_eligible": 0.4689847606782572,
+              "breed_ndcg_support": 335,
+              "breed_ndcg3": 0.33522240867367664
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 953,
+              "ndcg3": 0.30079496593439414,
+              "precision3_all": 0.19406631762652704,
+              "precision3_eligible": 0.19447359216509266,
+              "breed_ndcg_support": 422,
+              "breed_ndcg3": 0.3098134860071346
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.38038460799417806,
+              "precision3_all": 0.3795620437956204,
+              "precision3_eligible": 0.3795620437956204,
+              "breed_ndcg_support": 60,
+              "breed_ndcg3": 0.2928247867602828
+            }
+          }
+        },
+        "0.25": {
+          "queries": 2508,
+          "ndcg_support": 2506,
+          "ndcg3": 0.40370536658174105,
+          "precision3_all": 0.3915470494417863,
+          "precision3_eligible": 0.39185953711093374,
+          "breed_ndcg_support": 757,
+          "breed_ndcg3": 0.326811927627651,
+          "coverage": 0.6864268192968112,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1585,
+              "ndcg3": 0.42309105598944374,
+              "precision3_all": 0.4499054820415879,
+              "precision3_eligible": 0.4504731861198738,
+              "breed_ndcg_support": 74,
+              "breed_ndcg3": 0.08834745715605948
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 921,
+              "ndcg3": 0.37034345810051544,
+              "precision3_all": 0.2909880564603692,
+              "precision3_eligible": 0.2909880564603692,
+              "breed_ndcg_support": 683,
+              "breed_ndcg3": 0.35264848811798444
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1553,
+              "ndcg3": 0.4548702798563858,
+              "precision3_all": 0.5074050225370251,
+              "precision3_eligible": 0.5074050225370251,
+              "breed_ndcg_support": 335,
+              "breed_ndcg3": 0.3455577895735609
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 953,
+              "ndcg3": 0.3203274963660818,
+              "precision3_all": 0.2031413612565445,
+              "precision3_eligible": 0.20356768100734524,
+              "breed_ndcg_support": 422,
+              "breed_ndcg3": 0.3119307339028173
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.3984720168577311,
+              "precision3_all": 0.4038929440389294,
+              "precision3_eligible": 0.4038929440389294,
+              "breed_ndcg_support": 60,
+              "breed_ndcg3": 0.2823092908674252
+            }
+          }
+        },
+        "0.5": {
+          "queries": 2508,
+          "ndcg_support": 2506,
+          "ndcg3": 0.4475115637596404,
+          "precision3_all": 0.43992557150451883,
+          "precision3_eligible": 0.44027666932694864,
+          "breed_ndcg_support": 757,
+          "breed_ndcg3": 0.3451937650362738,
+          "coverage": 0.6737530662305805,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1585,
+              "ndcg3": 0.4723843359757916,
+              "precision3_all": 0.50430581810544,
+              "precision3_eligible": 0.5049421661409043,
+              "breed_ndcg_support": 74,
+              "breed_ndcg3": 0.24920260507675182
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 921,
+              "ndcg3": 0.40470663003260493,
+              "precision3_all": 0.3289902280130293,
+              "precision3_eligible": 0.3289902280130293,
+              "breed_ndcg_support": 683,
+              "breed_ndcg3": 0.3555939785604388
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1553,
+              "ndcg3": 0.5059235279632315,
+              "precision3_all": 0.5660012878300065,
+              "precision3_eligible": 0.5660012878300065,
+              "breed_ndcg_support": 335,
+              "breed_ndcg3": 0.3589322613902268
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 953,
+              "ndcg3": 0.35232396626942325,
+              "precision3_all": 0.23490401396160557,
+              "precision3_eligible": 0.2353969919552291,
+              "breed_ndcg_support": 422,
+              "breed_ndcg3": 0.3342876127173775
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.42921211129989617,
+              "precision3_all": 0.4257907542579075,
+              "precision3_eligible": 0.4257907542579075,
+              "breed_ndcg_support": 60,
+              "breed_ndcg3": 0.3261863408516333
+            }
+          }
+        },
+        "0.75": {
+          "queries": 2508,
+          "ndcg_support": 2506,
+          "ndcg3": 0.48557496382345733,
+          "precision3_all": 0.4812599681020734,
+          "precision3_eligible": 0.4816440542697526,
+          "breed_ndcg_support": 757,
+          "breed_ndcg3": 0.3694154703237854,
+          "coverage": 0.6649632052330335,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1585,
+              "ndcg3": 0.5156860371435049,
+              "precision3_all": 0.5477840789750053,
+              "precision3_eligible": 0.5484752891692954,
+              "breed_ndcg_support": 74,
+              "breed_ndcg3": 0.4485130240206123
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 921,
+              "ndcg3": 0.4337551470891736,
+              "precision3_all": 0.36663047412233074,
+              "precision3_eligible": 0.36663047412233074,
+              "breed_ndcg_support": 683,
+              "breed_ndcg3": 0.3608456035982141
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1553,
+              "ndcg3": 0.5507468656799027,
+              "precision3_all": 0.6172998497531658,
+              "precision3_eligible": 0.6172998497531658,
+              "breed_ndcg_support": 335,
+              "breed_ndcg3": 0.3819088488864366
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 953,
+              "ndcg3": 0.37937143435539894,
+              "precision3_all": 0.26003490401396157,
+              "precision3_eligible": 0.260580622595313,
+              "breed_ndcg_support": 422,
+              "breed_ndcg3": 0.3594977408960883
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.49142112021274303,
+              "precision3_all": 0.4744525547445255,
+              "precision3_eligible": 0.4744525547445255,
+              "breed_ndcg_support": 60,
+              "breed_ndcg3": 0.31039398130303864
+            }
+          }
+        },
+        "1": {
+          "queries": 2508,
+          "ndcg_support": 2506,
+          "ndcg3": 0.4992031948205661,
+          "precision3_all": 0.4944178628389155,
+          "precision3_eligible": 0.4948124501197127,
+          "breed_ndcg_support": 757,
+          "breed_ndcg3": 0.3743530548170632,
+          "coverage": 0.6943990188062142,
+          "subgroups": {
+            "dog": {
+              "queries": 1587,
+              "ndcg_support": 1585,
+              "ndcg3": 0.527870645333766,
+              "precision3_all": 0.5578659945389624,
+              "precision3_eligible": 0.5585699263932702,
+              "breed_ndcg_support": 74,
+              "breed_ndcg3": 0.5549172685349812
+            },
+            "cat": {
+              "queries": 921,
+              "ndcg_support": 921,
+              "ndcg3": 0.4498677886713567,
+              "precision3_all": 0.3850886717336228,
+              "precision3_eligible": 0.3850886717336228,
+              "breed_ndcg_support": 683,
+              "breed_ndcg3": 0.35478972858701063
+            },
+            "common_only": {
+              "queries": 1553,
+              "ndcg_support": 1553,
+              "ndcg3": 0.563802800687494,
+              "precision3_all": 0.6250268297918009,
+              "precision3_eligible": 0.6250268297918009,
+              "breed_ndcg_support": 335,
+              "breed_ndcg3": 0.3909060194929829
+            },
+            "contains_uncommon_color": {
+              "queries": 955,
+              "ndcg_support": 953,
+              "ndcg3": 0.3939322736124454,
+              "precision3_all": 0.28202443280977313,
+              "precision3_eligible": 0.2826162994053865,
+              "breed_ndcg_support": 422,
+              "breed_ndcg3": 0.36121266816674796
+            },
+            "low_luminance": {
+              "queries": 137,
+              "ndcg_support": 137,
+              "ndcg3": 0.5263503395027469,
+              "precision3_all": 0.5060827250608273,
+              "precision3_eligible": 0.5060827250608273,
+              "breed_ndcg_support": 60,
+              "breed_ndcg3": 0.35215894713180673
+            }
+          }
+        }
+      },
+      "paired_ndcg_vs_color": {
+        "random": {
+          "delta": -0.049415444360285506,
+          "lo95": -0.05698914147797017,
+          "hi95": -0.039952525179736395,
+          "query_groups": 822,
+          "replicates": 1000
+        },
+        "0.25": {
+          "delta": 0.026931543841690747,
+          "lo95": 0.021268574506116446,
+          "hi95": 0.03203273015451572,
+          "query_groups": 822,
+          "replicates": 1000
+        },
+        "0.5": {
+          "delta": 0.07073774101959009,
+          "lo95": 0.06094949163491859,
+          "hi95": 0.07853123472465799,
+          "query_groups": 822,
+          "replicates": 1000
+        },
+        "0.75": {
+          "delta": 0.10880114108340705,
+          "lo95": 0.0977775141427132,
+          "hi95": 0.11872159226305314,
+          "query_groups": 822,
+          "replicates": 1000
+        },
+        "1": {
+          "delta": 0.12242937208051584,
+          "lo95": 0.10995187561303128,
+          "hi95": 0.1338196740611865,
+          "query_groups": 822,
+          "replicates": 1000
+        }
+      },
+      "paired_ndcg_vs_random": {
+        "0": {
+          "delta": 0.049415444360285506,
+          "lo95": 0.04094985088523771,
+          "hi95": 0.05649593683201236,
+          "query_groups": 822,
+          "replicates": 1000
+        },
+        "0.25": {
+          "delta": 0.07634698820197626,
+          "lo95": 0.06521653314704871,
+          "hi95": 0.08559027651162422,
+          "query_groups": 822,
+          "replicates": 1000
+        },
+        "0.5": {
+          "delta": 0.1201531853798756,
+          "lo95": 0.10714523549068174,
+          "hi95": 0.13116863143011387,
+          "query_groups": 822,
+          "replicates": 1000
+        },
+        "0.75": {
+          "delta": 0.15821658544369258,
+          "lo95": 0.1447006713304122,
+          "hi95": 0.16828518536313833,
+          "query_groups": 822,
+          "replicates": 1000
+        },
+        "1": {
+          "delta": 0.17184481644080135,
+          "lo95": 0.1593162380681144,
+          "hi95": 0.18151061215869616,
+          "query_groups": 822,
+          "replicates": 1000
+        }
+      }
+    }
+  },
+  "final": {
+    "11": {
+      "candidate_size": 11,
+      "queries_requested": 1055,
+      "gallery_profiles": 2107,
+      "queries_scored": 1055,
+      "counts": {
+        "possible_precision_positive": 959,
+        "zero_ideal": 23
+      },
+      "metrics": {
+        "random": {
+          "queries": 1055,
+          "ndcg_support": 1032,
+          "ndcg3": 0.4451381728492132,
+          "precision3_all": 0.30347551342812,
+          "precision3_eligible": 0.31023901808785526,
+          "breed_ndcg_support": 254,
+          "breed_ndcg3": 0.4244473134949883,
+          "coverage": 0.7506881822496441,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 661,
+              "ndcg3": 0.44238950276962097,
+              "precision3_all": 0.3300932744231713,
+              "precision3_eligible": 0.33908219868885525,
+              "breed_ndcg_support": 8,
+              "breed_ndcg3": 0.23184297535714576
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 371,
+              "ndcg3": 0.4500353990557104,
+              "precision3_all": 0.2554078014184397,
+              "precision3_eligible": 0.25884995507637015,
+              "breed_ndcg_support": 246,
+              "breed_ndcg3": 0.43071086920678814
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 620,
+              "ndcg3": 0.4546975688271956,
+              "precision3_all": 0.3784219001610306,
+              "precision3_eligible": 0.3790322580645161,
+              "breed_ndcg_support": 108,
+              "breed_ndcg3": 0.4175268598344716
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 412,
+              "ndcg3": 0.4307526740473951,
+              "precision3_all": 0.19623655913978497,
+              "precision3_eligible": 0.20671521035598706,
+              "breed_ndcg_support": 146,
+              "breed_ndcg3": 0.4295665531890692
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.43595294287315484,
+              "precision3_all": 0.2533333333333333,
+              "precision3_eligible": 0.2533333333333333,
+              "breed_ndcg_support": 15,
+              "breed_ndcg3": 0.41875683765466754
+            }
+          }
+        },
+        "0": {
+          "queries": 1055,
+          "ndcg_support": 1032,
+          "ndcg3": 0.49611114952695234,
+          "precision3_all": 0.3428120063191153,
+          "precision3_eligible": 0.3504521963824289,
+          "breed_ndcg_support": 254,
+          "breed_ndcg3": 0.41043968786630664,
+          "coverage": 0.6872330327479829,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 661,
+              "ndcg3": 0.507747317414593,
+              "precision3_all": 0.37751595483554246,
+              "precision3_eligible": 0.3877962682803832,
+              "breed_ndcg_support": 8,
+              "breed_ndcg3": 0.1875
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 371,
+              "ndcg3": 0.4753793247999161,
+              "precision3_all": 0.2801418439716312,
+              "precision3_eligible": 0.2839173405211141,
+              "breed_ndcg_support": 246,
+              "breed_ndcg3": 0.4176897590164304
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 620,
+              "ndcg3": 0.5148570680902719,
+              "precision3_all": 0.43156199677938806,
+              "precision3_eligible": 0.432258064516129,
+              "breed_ndcg_support": 108,
+              "breed_ndcg3": 0.39630462806800676
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 412,
+              "ndcg3": 0.46790127207729676,
+              "precision3_all": 0.21582181259600614,
+              "precision3_eligible": 0.22734627831715212,
+              "breed_ndcg_support": 146,
+              "breed_ndcg3": 0.4208957594979257
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.5564796710882036,
+              "precision3_all": 0.3833333333333333,
+              "precision3_eligible": 0.3833333333333333,
+              "breed_ndcg_support": 15,
+              "breed_ndcg3": 0.3728109214621153
+            }
+          }
+        },
+        "0.25": {
+          "queries": 1055,
+          "ndcg_support": 1032,
+          "ndcg3": 0.5102226466084506,
+          "precision3_all": 0.35450236966824644,
+          "precision3_eligible": 0.3624031007751938,
+          "breed_ndcg_support": 254,
+          "breed_ndcg3": 0.42464704257480396,
+          "coverage": 0.6829615567157096,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 661,
+              "ndcg3": 0.5210285862803486,
+              "precision3_all": 0.38684339715267546,
+              "precision3_eligible": 0.3973777105395864,
+              "breed_ndcg_support": 8,
+              "breed_ndcg3": 0.3125
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 371,
+              "ndcg3": 0.4909700155488154,
+              "precision3_all": 0.29609929078014185,
+              "precision3_eligible": 0.3000898472596586,
+              "breed_ndcg_support": 246,
+              "breed_ndcg3": 0.4282941008699195
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 620,
+              "ndcg3": 0.5325314540903003,
+              "precision3_all": 0.44659151905528716,
+              "precision3_eligible": 0.4473118279569892,
+              "breed_ndcg_support": 108,
+              "breed_ndcg3": 0.4129837087837682
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 412,
+              "ndcg3": 0.47665114020372507,
+              "precision3_all": 0.2227342549923195,
+              "precision3_eligible": 0.23462783171521034,
+              "breed_ndcg_support": 146,
+              "breed_ndcg3": 0.43327471414625507
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.5689233442143677,
+              "precision3_all": 0.39166666666666666,
+              "precision3_eligible": 0.39166666666666666,
+              "breed_ndcg_support": 15,
+              "breed_ndcg3": 0.38295848441032626
+            }
+          }
+        },
+        "0.5": {
+          "queries": 1055,
+          "ndcg_support": 1032,
+          "ndcg3": 0.538298704967317,
+          "precision3_all": 0.3778830963665087,
+          "precision3_eligible": 0.3863049095607235,
+          "breed_ndcg_support": 254,
+          "breed_ndcg3": 0.41726877902826476,
+          "coverage": 0.6815377313716184,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 661,
+              "ndcg3": 0.5505499774933543,
+              "precision3_all": 0.415807560137457,
+              "precision3_eligible": 0.42713061018658605,
+              "breed_ndcg_support": 8,
+              "breed_ndcg3": 0.25
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 371,
+              "ndcg3": 0.516470966046264,
+              "precision3_all": 0.30939716312056736,
+              "precision3_eligible": 0.31356693620844567,
+              "breed_ndcg_support": 246,
+              "breed_ndcg3": 0.42270841411861493
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 620,
+              "ndcg3": 0.5636999528180608,
+              "precision3_all": 0.477187332259796,
+              "precision3_eligible": 0.4779569892473118,
+              "breed_ndcg_support": 108,
+              "breed_ndcg3": 0.41767806577979744
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 412,
+              "ndcg3": 0.5000735261627994,
+              "precision3_all": 0.2357910906298003,
+              "precision3_eligible": 0.2483818770226537,
+              "breed_ndcg_support": 146,
+              "breed_ndcg3": 0.4169660189654872
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.6002586686085136,
+              "precision3_all": 0.425,
+              "precision3_eligible": 0.425,
+              "breed_ndcg_support": 15,
+              "breed_ndcg3": 0.42169401728533695
+            }
+          }
+        },
+        "0.75": {
+          "queries": 1055,
+          "ndcg_support": 1032,
+          "ndcg3": 0.5764291782788374,
+          "precision3_all": 0.4154818325434439,
+          "precision3_eligible": 0.4247416020671834,
+          "breed_ndcg_support": 254,
+          "breed_ndcg3": 0.4450817066042639,
+          "coverage": 0.677266255339345,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 661,
+              "ndcg3": 0.5813653572971043,
+              "precision3_all": 0.4516445753559155,
+              "precision3_eligible": 0.4639435199193141,
+              "breed_ndcg_support": 8,
+              "breed_ndcg3": 0.375
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 371,
+              "ndcg3": 0.567634530486184,
+              "precision3_all": 0.35017730496453897,
+              "precision3_eligible": 0.35489667565139266,
+              "breed_ndcg_support": 246,
+              "breed_ndcg3": 0.4473607864938334
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 620,
+              "ndcg3": 0.6033369132921886,
+              "precision3_all": 0.5222758990874933,
+              "precision3_eligible": 0.5231182795698924,
+              "breed_ndcg_support": 108,
+              "breed_ndcg3": 0.4466298202273535
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 412,
+              "ndcg3": 0.5359369556859304,
+              "precision3_all": 0.2626728110599078,
+              "precision3_eligible": 0.2766990291262136,
+              "breed_ndcg_support": 146,
+              "breed_ndcg3": 0.4439365266638962
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.6226130242541308,
+              "precision3_all": 0.425,
+              "precision3_eligible": 0.425,
+              "breed_ndcg_support": 15,
+              "breed_ndcg3": 0.492456853815636
+            }
+          }
+        },
+        "1": {
+          "queries": 1055,
+          "ndcg_support": 1032,
+          "ndcg3": 0.5818863428398592,
+          "precision3_all": 0.42116903633491315,
+          "precision3_eligible": 0.4305555555555555,
+          "breed_ndcg_support": 254,
+          "breed_ndcg3": 0.44274091667586973,
+          "coverage": 0.6934029425723778,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 661,
+              "ndcg3": 0.5891886084914717,
+              "precision3_all": 0.46097201767304863,
+              "precision3_eligible": 0.4735249621785174,
+              "breed_ndcg_support": 8,
+              "breed_ndcg3": 0.4538662191964322
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 371,
+              "ndcg3": 0.5688761067328084,
+              "precision3_all": 0.34929078014184395,
+              "precision3_eligible": 0.3539982030548068,
+              "breed_ndcg_support": 246,
+              "breed_ndcg3": 0.4423791182199165
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 620,
+              "ndcg3": 0.6146744718505468,
+              "precision3_all": 0.5287171229200215,
+              "precision3_eligible": 0.5295698924731183,
+              "breed_ndcg_support": 108,
+              "breed_ndcg3": 0.45252091992903704
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 412,
+              "ndcg3": 0.5325449836490187,
+              "precision3_all": 0.2672811059907834,
+              "precision3_eligible": 0.2815533980582524,
+              "breed_ndcg_support": 146,
+              "breed_ndcg3": 0.435506393721472
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.5800024418164361,
+              "precision3_all": 0.36666666666666664,
+              "precision3_eligible": 0.36666666666666664,
+              "breed_ndcg_support": 15,
+              "breed_ndcg3": 0.5434808962815442
+            }
+          }
+        }
+      },
+      "paired_ndcg_vs_color": {
+        "random": {
+          "delta": -0.05097297667773922,
+          "lo95": -0.06593730998738684,
+          "hi95": -0.031437232917827906,
+          "query_groups": 369,
+          "replicates": 1000
+        },
+        "0.25": {
+          "delta": 0.01411149708149815,
+          "lo95": 0.0090908735684792,
+          "hi95": 0.019676427223803954,
+          "query_groups": 369,
+          "replicates": 1000
+        },
+        "0.5": {
+          "delta": 0.04218755544036454,
+          "lo95": 0.031902274362645824,
+          "hi95": 0.05338722751440895,
+          "query_groups": 369,
+          "replicates": 1000
+        },
+        "0.75": {
+          "delta": 0.08031802875188503,
+          "lo95": 0.06511688872792588,
+          "hi95": 0.09787778157444392,
+          "query_groups": 369,
+          "replicates": 1000
+        },
+        "1": {
+          "delta": 0.08577519331290681,
+          "lo95": 0.06545785176973395,
+          "hi95": 0.10997213295417049,
+          "query_groups": 369,
+          "replicates": 1000
+        }
+      },
+      "paired_ndcg_vs_random": {
+        "0": {
+          "delta": 0.05097297667773922,
+          "lo95": 0.031635347083814706,
+          "hi95": 0.06585580434424486,
+          "query_groups": 369,
+          "replicates": 1000
+        },
+        "0.25": {
+          "delta": 0.06508447375923737,
+          "lo95": 0.04522693860157847,
+          "hi95": 0.08055779164094742,
+          "query_groups": 369,
+          "replicates": 1000
+        },
+        "0.5": {
+          "delta": 0.09316053211810375,
+          "lo95": 0.07378447150193414,
+          "hi95": 0.10895406778744914,
+          "query_groups": 369,
+          "replicates": 1000
+        },
+        "0.75": {
+          "delta": 0.13129100542962424,
+          "lo95": 0.11497225121682013,
+          "hi95": 0.14555001719478552,
+          "query_groups": 369,
+          "replicates": 1000
+        },
+        "1": {
+          "delta": 0.136748169990646,
+          "lo95": 0.1194342660265074,
+          "hi95": 0.1514587792733234,
+          "query_groups": 369,
+          "replicates": 1000
+        }
+      },
+      "selected_zero_precision_when_possible": {
+        "all": 189,
+        "cat": 83,
+        "dog": 106,
+        "contains_uncommon_color": 112,
+        "low_luminance": 6
+      }
+    },
+    "50": {
+      "candidate_size": 50,
+      "queries_requested": 1055,
+      "gallery_profiles": 2107,
+      "queries_scored": 1055,
+      "counts": {
+        "possible_precision_positive": 1050,
+        "zero_ideal": 4
+      },
+      "metrics": {
+        "random": {
+          "queries": 1055,
+          "ndcg_support": 1051,
+          "ndcg3": 0.32771409433953214,
+          "precision3_all": 0.3034123222748815,
+          "precision3_eligible": 0.30456707897240726,
+          "breed_ndcg_support": 298,
+          "breed_ndcg3": 0.3563839465679936,
+          "coverage": 0.7545325106786901,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 675,
+              "ndcg3": 0.3311239419484505,
+              "precision3_all": 0.3297987236131566,
+              "precision3_eligible": 0.3317530864197531,
+              "breed_ndcg_support": 22,
+              "breed_ndcg3": 0.031191218121532405
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 376,
+              "ndcg3": 0.32159269238203236,
+              "precision3_all": 0.25576241134751776,
+              "precision3_eligible": 0.25576241134751776,
+              "breed_ndcg_support": 276,
+              "breed_ndcg3": 0.38230510608184193
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 621,
+              "ndcg3": 0.35335320123038155,
+              "precision3_all": 0.3834138486312399,
+              "precision3_eligible": 0.3834138486312399,
+              "breed_ndcg_support": 125,
+              "breed_ndcg3": 0.35696042527845767
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 430,
+              "ndcg3": 0.2906864539227473,
+              "precision3_all": 0.18894009216589866,
+              "precision3_eligible": 0.19069767441860466,
+              "breed_ndcg_support": 173,
+              "breed_ndcg3": 0.3559674157078317
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.33637213408026584,
+              "precision3_all": 0.2733333333333333,
+              "precision3_eligible": 0.2733333333333333,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.34252838454581225
+            }
+          }
+        },
+        "0": {
+          "queries": 1055,
+          "ndcg_support": 1051,
+          "ndcg3": 0.3736667493663676,
+          "precision3_all": 0.35545023696682465,
+          "precision3_eligible": 0.35680304471931495,
+          "breed_ndcg_support": 298,
+          "breed_ndcg3": 0.3442047880510618,
+          "coverage": 0.6592311343141908,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 675,
+              "ndcg3": 0.3850069771526423,
+              "precision3_all": 0.38291605301914583,
+              "precision3_eligible": 0.3851851851851852,
+              "breed_ndcg_support": 22,
+              "breed_ndcg3": 0.022727272727272728
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 376,
+              "ndcg3": 0.3533086276755819,
+              "precision3_all": 0.3058510638297872,
+              "precision3_eligible": 0.3058510638297872,
+              "breed_ndcg_support": 276,
+              "breed_ndcg3": 0.3698298073884653
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 621,
+              "ndcg3": 0.40820575918535534,
+              "precision3_all": 0.45088566827697263,
+              "precision3_eligible": 0.45088566827697263,
+              "breed_ndcg_support": 125,
+              "breed_ndcg3": 0.35977140347167325
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 430,
+              "ndcg3": 0.3237859933254574,
+              "precision3_all": 0.21889400921658986,
+              "precision3_eligible": 0.22093023255813954,
+              "breed_ndcg_support": 173,
+              "breed_ndcg3": 0.3329572335564004
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.41351008412840107,
+              "precision3_all": 0.41666666666666663,
+              "precision3_eligible": 0.41666666666666663,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.397345278682522
+            }
+          }
+        },
+        "0.25": {
+          "queries": 1055,
+          "ndcg_support": 1051,
+          "ndcg3": 0.4009694085275789,
+          "precision3_all": 0.385781990521327,
+          "precision3_eligible": 0.3872502378686965,
+          "breed_ndcg_support": 298,
+          "breed_ndcg3": 0.34745272697844337,
+          "coverage": 0.6601803512102515,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 675,
+              "ndcg3": 0.4164348152181197,
+              "precision3_all": 0.42169857633775154,
+              "precision3_eligible": 0.4241975308641975,
+              "breed_ndcg_support": 22,
+              "breed_ndcg3": 0.036662436199214964
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 376,
+              "ndcg3": 0.37320571300599636,
+              "precision3_all": 0.32092198581560283,
+              "precision3_eligible": 0.32092198581560283,
+              "breed_ndcg_support": 276,
+              "breed_ndcg3": 0.37222586609852676
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 621,
+              "ndcg3": 0.4431738098342901,
+              "precision3_all": 0.49006977992485246,
+              "precision3_eligible": 0.49006977992485246,
+              "breed_ndcg_support": 125,
+              "breed_ndcg3": 0.3569839978783409
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 430,
+              "ndcg3": 0.3400184010590495,
+              "precision3_all": 0.23655913978494622,
+              "precision3_eligible": 0.23875968992248064,
+              "breed_ndcg_support": 173,
+              "breed_ndcg3": 0.34056597054788157
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.43449097452837754,
+              "precision3_all": 0.4333333333333333,
+              "precision3_eligible": 0.4333333333333333,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.397345278682522
+            }
+          }
+        },
+        "0.5": {
+          "queries": 1055,
+          "ndcg_support": 1051,
+          "ndcg3": 0.43624665656344835,
+          "precision3_all": 0.4281200631911532,
+          "precision3_eligible": 0.4297494449730415,
+          "breed_ndcg_support": 298,
+          "breed_ndcg3": 0.3521159439534791,
+          "coverage": 0.6516373991457048,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 675,
+              "ndcg3": 0.4565825424962904,
+              "precision3_all": 0.468826705940108,
+              "precision3_eligible": 0.4716049382716048,
+              "breed_ndcg_support": 22,
+              "breed_ndcg3": 0.11738299630855523
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 376,
+              "ndcg3": 0.3997394145297559,
+              "precision3_all": 0.35460992907801414,
+              "precision3_eligible": 0.35460992907801414,
+              "breed_ndcg_support": 276,
+              "breed_ndcg3": 0.37082654122952374
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 621,
+              "ndcg3": 0.4869064824174707,
+              "precision3_all": 0.548040794417606,
+              "precision3_eligible": 0.548040794417606,
+              "breed_ndcg_support": 125,
+              "breed_ndcg3": 0.34058150412515753
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 430,
+              "ndcg3": 0.36308444294636016,
+              "precision3_all": 0.25652841781874036,
+              "precision3_eligible": 0.2589147286821705,
+              "breed_ndcg_support": 173,
+              "breed_ndcg3": 0.36045007677741087
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.43223376889782195,
+              "precision3_all": 0.425,
+              "precision3_eligible": 0.425,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.36347952225853364
+            }
+          }
+        },
+        "0.75": {
+          "queries": 1055,
+          "ndcg_support": 1051,
+          "ndcg3": 0.48188315269893417,
+          "precision3_all": 0.4843601895734597,
+          "precision3_eligible": 0.4862036156041865,
+          "breed_ndcg_support": 298,
+          "breed_ndcg3": 0.3513213598227818,
+          "coverage": 0.6568580920740389,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 675,
+              "ndcg3": 0.5060040932573734,
+              "precision3_all": 0.5321551300932743,
+              "precision3_eligible": 0.5353086419753087,
+              "breed_ndcg_support": 22,
+              "breed_ndcg3": 0.2258763057283071
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 376,
+              "ndcg3": 0.4385809322815232,
+              "precision3_all": 0.39804964539007087,
+              "precision3_eligible": 0.39804964539007087,
+              "breed_ndcg_support": 276,
+              "breed_ndcg3": 0.3613206032650951
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 621,
+              "ndcg3": 0.5456735456615613,
+              "precision3_all": 0.6280193236714976,
+              "precision3_eligible": 0.6280193236714976,
+              "breed_ndcg_support": 125,
+              "breed_ndcg3": 0.333307671295307
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 430,
+              "ndcg3": 0.38975795728081414,
+              "precision3_all": 0.2788018433179723,
+              "precision3_eligible": 0.2813953488372093,
+              "breed_ndcg_support": 173,
+              "breed_ndcg3": 0.36433703072413653
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.5314408216090445,
+              "precision3_all": 0.5416666666666666,
+              "precision3_eligible": 0.5416666666666666,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.25698464169390023
+            }
+          }
+        },
+        "1": {
+          "queries": 1055,
+          "ndcg_support": 1051,
+          "ndcg3": 0.5019658920076995,
+          "precision3_all": 0.49921011058451814,
+          "precision3_eligible": 0.5011100539169046,
+          "breed_ndcg_support": 298,
+          "breed_ndcg3": 0.3778907850580014,
+          "coverage": 0.6668248694826768,
+          "subgroups": {
+            "dog": {
+              "queries": 679,
+              "ndcg_support": 675,
+              "ndcg3": 0.5258562690346028,
+              "precision3_all": 0.5454099165439372,
+              "precision3_eligible": 0.548641975308642,
+              "breed_ndcg_support": 22,
+              "breed_ndcg3": 0.31780250102361535
+            },
+            "cat": {
+              "queries": 376,
+              "ndcg_support": 376,
+              "ndcg3": 0.45907758218546596,
+              "precision3_all": 0.41578014184397166,
+              "precision3_eligible": 0.41578014184397166,
+              "breed_ndcg_support": 276,
+              "breed_ndcg3": 0.3826804308868293
+            },
+            "common_only": {
+              "queries": 621,
+              "ndcg_support": 621,
+              "ndcg3": 0.5671247658835653,
+              "precision3_all": 0.6398282340311326,
+              "precision3_eligible": 0.6398282340311326,
+              "breed_ndcg_support": 125,
+              "breed_ndcg3": 0.34962802504266
+            },
+            "contains_uncommon_color": {
+              "queries": 434,
+              "ndcg_support": 430,
+              "ndcg3": 0.4078643555497629,
+              "precision3_all": 0.29800307219662053,
+              "precision3_eligible": 0.3007751937984496,
+              "breed_ndcg_support": 173,
+              "breed_ndcg3": 0.398311854433248
+            },
+            "low_luminance": {
+              "queries": 40,
+              "ndcg_support": 40,
+              "ndcg3": 0.5558411394115409,
+              "precision3_all": 0.5083333333333333,
+              "precision3_eligible": 0.5083333333333333,
+              "breed_ndcg_support": 16,
+              "breed_ndcg3": 0.27234527868252195
+            }
+          }
+        }
+      },
+      "paired_ndcg_vs_color": {
+        "random": {
+          "delta": -0.04595265502683549,
+          "lo95": -0.0569213672223998,
+          "hi95": -0.03330845420299082,
+          "query_groups": 371,
+          "replicates": 1000
+        },
+        "0.25": {
+          "delta": 0.0273026591612113,
+          "lo95": 0.020847651578545585,
+          "hi95": 0.032822996006980965,
+          "query_groups": 371,
+          "replicates": 1000
+        },
+        "0.5": {
+          "delta": 0.0625799071970807,
+          "lo95": 0.048623171403371655,
+          "hi95": 0.07334844107440731,
+          "query_groups": 371,
+          "replicates": 1000
+        },
+        "0.75": {
+          "delta": 0.10821640333256649,
+          "lo95": 0.0897757735916628,
+          "hi95": 0.12222298816006705,
+          "query_groups": 371,
+          "replicates": 1000
+        },
+        "1": {
+          "delta": 0.1282991426413319,
+          "lo95": 0.1105795338674675,
+          "hi95": 0.1427791429269533,
+          "query_groups": 371,
+          "replicates": 1000
+        }
+      },
+      "paired_ndcg_vs_random": {
+        "0": {
+          "delta": 0.04595265502683549,
+          "lo95": 0.03386368584551666,
+          "hi95": 0.05730527398511539,
+          "query_groups": 371,
+          "replicates": 1000
+        },
+        "0.25": {
+          "delta": 0.07325531418804679,
+          "lo95": 0.05935147238275739,
+          "hi95": 0.08550891802577293,
+          "query_groups": 371,
+          "replicates": 1000
+        },
+        "0.5": {
+          "delta": 0.10853256222391619,
+          "lo95": 0.09056761939751773,
+          "hi95": 0.12244084553150235,
+          "query_groups": 371,
+          "replicates": 1000
+        },
+        "0.75": {
+          "delta": 0.154169058359402,
+          "lo95": 0.13516801221726618,
+          "hi95": 0.1670699236057962,
+          "query_groups": 371,
+          "replicates": 1000
+        },
+        "1": {
+          "delta": 0.1742517976681674,
+          "lo95": 0.15792649003427764,
+          "hi95": 0.18793046484618664,
+          "query_groups": 371,
+          "replicates": 1000
+        }
+      },
+      "selected_zero_precision_when_possible": {
+        "all": 209,
+        "cat": 95,
+        "dog": 114,
+        "contains_uncommon_color": 163,
+        "low_luminance": 7
+      }
+    }
+  },
+  "independent_view": {
+    "11": {
+      "candidate_size": 11,
+      "queries_with_distinct_alternate": 816,
+      "metrics": {
+        "random": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.09313725490196079,
+            "recall3": 0.27071078431372547,
+            "mrr": 0.27506973622782444
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.0903409090909091,
+            "recall3": 0.26477272727272727,
+            "mrr": 0.27245849321133414
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.09826388888888889,
+            "recall3": 0.2815972222222222,
+            "mrr": 0.27985701509139005
+          }
+        },
+        "0": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.4375,
+            "recall3": 0.6495098039215687,
+            "mrr": 0.5878960738335738
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.4393939393939394,
+            "recall3": 0.6647727272727273,
+            "mrr": 0.5939919350430714
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.4340277777777778,
+            "recall3": 0.6215277777777778,
+            "mrr": 0.5767203282828283
+          }
+        },
+        "0.25": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.5428921568627451,
+            "recall3": 0.7340686274509803,
+            "mrr": 0.66923696877741
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.5625,
+            "recall3": 0.7613636363636364,
+            "mrr": 0.687808004285277
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.5069444444444444,
+            "recall3": 0.6840277777777778,
+            "mrr": 0.6351900703463202
+          }
+        },
+        "0.5": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.6556372549019608,
+            "recall3": 0.8235294117647058,
+            "mrr": 0.7596811957106075
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.6950757575757576,
+            "recall3": 0.8674242424242424,
+            "mrr": 0.7942521808999082
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.5833333333333334,
+            "recall3": 0.7430555555555556,
+            "mrr": 0.6963010561968895
+          }
+        },
+        "0.75": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.7475490196078431,
+            "recall3": 0.9019607843137255,
+            "mrr": 0.8321380382961265
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.7935606060606061,
+            "recall3": 0.928030303030303,
+            "mrr": 0.8655641233766235
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.6631944444444444,
+            "recall3": 0.8541666666666666,
+            "mrr": 0.7708568823152157
+          }
+        },
+        "1": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.7806372549019608,
+            "recall3": 0.9264705882352942,
+            "mrr": 0.8598836756924992
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.8125,
+            "recall3": 0.9412878787878788,
+            "mrr": 0.8815092893217893
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.7222222222222222,
+            "recall3": 0.8993055555555556,
+            "mrr": 0.820236717372134
+          }
+        }
+      }
+    },
+    "50": {
+      "candidate_size": 50,
+      "queries_with_distinct_alternate": 816,
+      "metrics": {
+        "random": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.020465686274509808,
+            "recall3": 0.06372549019607843,
+            "mrr": 0.09110483026155076
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.019886363636363636,
+            "recall3": 0.06041666666666667,
+            "mrr": 0.08881701295096021
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.021527777777777778,
+            "recall3": 0.06979166666666667,
+            "mrr": 0.09529916199763346
+          }
+        },
+        "0": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.2647058823529412,
+            "recall3": 0.41299019607843135,
+            "mrr": 0.37837180532639136
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.2878787878787879,
+            "recall3": 0.42613636363636365,
+            "mrr": 0.3965870709346756
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.2222222222222222,
+            "recall3": 0.3888888888888889,
+            "mrr": 0.3449771517112037
+          }
+        },
+        "0.25": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.35784313725490197,
+            "recall3": 0.5134803921568627,
+            "mrr": 0.46848853486585956
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.38825757575757575,
+            "recall3": 0.5416666666666666,
+            "mrr": 0.4965141750068181
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.3020833333333333,
+            "recall3": 0.4618055555555556,
+            "mrr": 0.41710819460743576
+          }
+        },
+        "0.5": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.5012254901960784,
+            "recall3": 0.6348039215686274,
+            "mrr": 0.5947917561913366
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.5454545454545454,
+            "recall3": 0.6742424242424242,
+            "mrr": 0.6348541374406693
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.4201388888888889,
+            "recall3": 0.5625,
+            "mrr": 0.5213440572342272
+          }
+        },
+        "0.75": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.6078431372549019,
+            "recall3": 0.7279411764705882,
+            "mrr": 0.6941934703480911
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.6685606060606061,
+            "recall3": 0.7670454545454546,
+            "mrr": 0.745764815598532
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.4965277777777778,
+            "recall3": 0.65625,
+            "mrr": 0.599646004055616
+          }
+        },
+        "1": {
+          "all": {
+            "queries": 816,
+            "recall1": 0.616421568627451,
+            "recall3": 0.7696078431372549,
+            "mrr": 0.7131919218141638
+          },
+          "dog": {
+            "queries": 528,
+            "recall1": 0.6837121212121212,
+            "recall3": 0.8314393939393939,
+            "mrr": 0.7698778543778549
+          },
+          "cat": {
+            "queries": 288,
+            "recall1": 0.4930555555555556,
+            "recall3": 0.65625,
+            "mrr": 0.6092677121140635
+          }
+        }
+      }
+    }
+  },
+  "audit": {
+    "duplicate_pairs_reviewed_later": 0,
+    "retrieval_cases_reviewed_later": 0
+  },
+  "elapsed_seconds": 557.156020226,
+  "process_cpu_seconds": 426.239931421,
+  "duplicate_scan_seconds": 408.65004617400007,
+  "first_image_encoding_seconds": 127.00334634299998,
+  "alternate_encoding_seconds": 9.717158710000035,
+  "mean_cpu_encoder_ms": 2.8172907389699815,
+  "observed_peak_rss_mib": 263.65625,
+  "model_sha256": "7ff8a910fead52d23e4c023cc1b56d3c305f34b4506b4d83368597742ee032ac",
+  "gain": "linear graded Jaccard; discount 1/log2(rank+1); zero-ideal excluded from nDCG only",
+  "precision_rule": "Jaccard >= 0.5; all scored queries; denominator min(3, candidate pool length)",
+  "limitations": [
+    "Historical coat annotations are a graded proxy and favor color features. Human visual resemblance remains unmeasured.",
+    "Rescuer grouping and conservative duplicate filtering reduce leakage, but repeated identities, shared scenes, pose and photographer bias may remain.",
+    "The breed diagnostic uses known non-mixed primary annotation; it does not predict breed.",
+    "Independent-view retrieval is same-profile robustness only. Shared backgrounds and multiple animals can affect it.",
+    "No donation behavior, financial need, health, personality or adoption speed is inferred."
+  ]
+}

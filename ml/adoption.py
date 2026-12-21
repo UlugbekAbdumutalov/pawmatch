@@ -60,7 +60,11 @@ class TrainingSource:
                 raise ValueError("Expected train/train.csv or train.csv in the authorized training directory.")
             self.prefix = ""
             photo_dir = self.path / "train_images"
-            self.image_names = sorted(f.relative_to(self.path).as_posix() for f in photo_dir.glob("*") if f.is_file() and f.suffix.lower() in (".jpg", ".jpeg"))
+            # The official mounted input provides image filenames through one directory listing.
+            # Defer readability checks to the existing decode stage, avoiding remote stat calls
+            # for every entry; an unusable image is still counted and excluded there.
+            print("Listing mounted training image filenames...", flush=True)
+            self.image_names = sorted("train_images/" + name for name in os.listdir(photo_dir) if name.lower().endswith((".jpg", ".jpeg")))
         else:
             raise ValueError("Provide the authorized Adoption Prediction ZIP or extracted training folder.")
         if not self.image_names:

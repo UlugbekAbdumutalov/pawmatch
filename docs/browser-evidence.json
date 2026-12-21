@@ -20,15 +20,19 @@
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/assets/index-hprIht3G.js"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-BSzDcUJR.css"
     },
     {
       "method": "GET",
       "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/favicon.svg"
     },
     {
       "method": "GET",
@@ -44,11 +48,11 @@
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/assets/index-hprIht3G.js"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-BSzDcUJR.css"
     },
     {
       "method": "GET",
@@ -64,11 +68,19 @@
     },
     {
       "method": "GET",
+      "url": "/favicon.svg"
+    },
+    {
+      "method": "GET",
       "url": "/photos/cat-02.jpg"
     },
     {
       "method": "GET",
       "url": "/photos/dog-02.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/favicon.svg"
     },
     {
       "method": "GET",
@@ -117,6 +129,10 @@
     },
     {
       "method": "GET",
+      "url": "/favicon.svg"
+    },
+    {
+      "method": "GET",
       "url": "/api/cards/[id]?page=0"
     },
     {
@@ -125,11 +141,19 @@
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/assets/index-hprIht3G.js"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-BSzDcUJR.css"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/favicon.svg"
     },
     {
       "method": "GET",
@@ -138,10 +162,6 @@
     {
       "method": "GET",
       "url": "/fonts/fraunces.woff2"
-    },
-    {
-      "method": "GET",
-      "url": "/api/session"
     },
     {
       "method": "GET",
@@ -191,11 +211,19 @@
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/assets/index-hprIht3G.js"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-BSzDcUJR.css"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/favicon.svg"
     },
     {
       "method": "GET",
@@ -204,10 +232,6 @@
     {
       "method": "GET",
       "url": "/fonts/fraunces.woff2"
-    },
-    {
-      "method": "GET",
-      "url": "/api/session"
     },
     {
       "method": "GET",
@@ -265,15 +289,19 @@
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/assets/index-hprIht3G.js"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-BSzDcUJR.css"
     },
     {
       "method": "GET",
       "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/favicon.svg"
     },
     {
       "method": "GET",
@@ -293,7 +321,7 @@
     },
     {
       "method": "GET",
-      "url": "/assets/export-D88iD2D_.js"
+      "url": "/assets/export-avu92Gc2.js"
     },
     {
       "method": "GET",
@@ -302,6 +330,10 @@
     {
       "method": "GET",
       "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
+      "url": "/api/session"
     },
     {
       "method": "GET",
@@ -309,11 +341,15 @@
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/api/cards/[id]?page=0"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-hprIht3G.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BSzDcUJR.css"
     },
     {
       "method": "GET",
@@ -322,6 +358,10 @@
     {
       "method": "GET",
       "url": "/photos/dog-02.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/favicon.svg"
     },
     {
       "method": "GET",
@@ -357,6 +397,14 @@
     },
     {
       "method": "GET",
+      "url": "/api/session"
+    },
+    {
+      "method": "GET",
+      "url": "/api/cards/[id]?page=0"
+    },
+    {
+      "method": "GET",
       "url": "/photos/cat-09.jpg"
     },
     {
@@ -369,27 +417,23 @@
     },
     {
       "method": "GET",
-      "url": "/api/session"
-    },
-    {
-      "method": "GET",
-      "url": "/api/cards/[id]?page=0"
-    },
-    {
-      "method": "GET",
       "url": "/"
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/assets/index-hprIht3G.js"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-BSzDcUJR.css"
     },
     {
       "method": "GET",
       "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/favicon.svg"
     },
     {
       "method": "GET",
@@ -405,35 +449,11 @@
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/assets/index-hprIht3G.js"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
-    },
-    {
-      "method": "GET",
-      "url": "/photos/cat-01.jpg"
-    },
-    {
-      "method": "GET",
-      "url": "/fonts/source.woff2"
-    },
-    {
-      "method": "GET",
-      "url": "/fonts/fraunces.woff2"
-    },
-    {
-      "method": "GET",
-      "url": "/"
-    },
-    {
-      "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
-    },
-    {
-      "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-BSzDcUJR.css"
     },
     {
       "method": "GET",
@@ -449,15 +469,19 @@
     },
     {
       "method": "GET",
+      "url": "/favicon.svg"
+    },
+    {
+      "method": "GET",
       "url": "/"
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/assets/index-hprIht3G.js"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-BSzDcUJR.css"
     },
     {
       "method": "GET",
@@ -473,19 +497,55 @@
     },
     {
       "method": "GET",
+      "url": "/favicon.svg"
+    },
+    {
+      "method": "GET",
       "url": "/"
     },
     {
       "method": "GET",
-      "url": "/assets/index-BqMv394W.js"
+      "url": "/assets/index-hprIht3G.js"
     },
     {
       "method": "GET",
-      "url": "/assets/index-CjF51hyi.css"
+      "url": "/assets/index-BSzDcUJR.css"
     },
     {
       "method": "GET",
       "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/favicon.svg"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/source.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/fonts/fraunces.woff2"
+    },
+    {
+      "method": "GET",
+      "url": "/"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-hprIht3G.js"
+    },
+    {
+      "method": "GET",
+      "url": "/assets/index-BSzDcUJR.css"
+    },
+    {
+      "method": "GET",
+      "url": "/photos/cat-01.jpg"
+    },
+    {
+      "method": "GET",
+      "url": "/favicon.svg"
     },
     {
       "method": "GET",
@@ -497,7 +557,7 @@
     }
   ],
   "errors": [],
-  "coldMatchingMs": 1399,
+  "coldMatchingMs": 886,
   "sampleRanks": [
     "Kaya",
     "Manja",

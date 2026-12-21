@@ -1,5 +1,7 @@
 # Competition release — verified deployment
 
+The redesigned purple interface, original cat icons and coordinated PNG export are deployed to the existing public Worker. The full local browser flow, responsive design checks and hosted fresh-photo/two-guest smoke test passed. The replacement 95.60-second video is ready for owner review at `docs/demo-redesign.mp4` before publication.
+
 | Item | Status |
 |---|---|
 | Local preview | Verified http://127.0.0.1:8787 |
@@ -13,7 +15,7 @@
 | Public live test URL | Deployed and verified over HTTPS: https://pawmatch-competition.pawmatch-birthday-post.workers.dev; seven asset checks, fresh photo, two guests, RM30 and redaction passed |
 | Public GitHub repository | Public source published: https://github.com/UlugbekAbdumutalov/pawmatch |
 | Public Kaggle notebook | Published and verified: https://www.kaggle.com/code/ulugbekabdumutalov/pawmatch-the-birthday-post; version 4 COMPLETE, official offline CPU rerun exactly matches local results. Public assets: https://www.kaggle.com/datasets/ulugbekabdumutalov/pawmatch-notebook-assets |
-| YouTube URL | Published unlisted on YouTube; anonymous metadata verified: (unlisted URL retained in the owner submission copy) |
+| YouTube URL | Published unlisted on YouTube; anonymous metadata verified: https://www.youtube.com/watch?v=vP1yecxOVzs |
 | Human review and physical device | PENDING; browser mobile emulation and hosted test passed; D1 usage snapshot and documented free-tier model recorded |
 | Submission status | PENDING owner rule acceptance, final writeup review and direct submission |
 

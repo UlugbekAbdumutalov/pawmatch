@@ -1,5 +1,11 @@
 # Demo candidate and final spoken script
 
+## Purple redesign replacement video (pending owner review)
+
+`docs/demo-redesign.mp4` is the revised 95.60-second, 1920 × 1080 H.264/AAC candidate. The edit shows actual desktop and mobile browser activity, independent guest sessions, the saved postcard, held-out model evaluation and illustrative costs. It uses English editorial captions and an original locally composed instrumental soundtrack. The replacement has been checked locally and is awaiting owner review before YouTube publication. The existing unlisted video remains the current published link.
+
+Reproduce with `node tests/capture-redesign.mjs` against a local seeded Worker, followed by `python ml/edit_redesign_demo.py`. Set `PAWMATCH_URL` and `PAWMATCH_WORKDIR` to the local endpoint and media scratch directory.
+
 The final narrated walkthrough is docs/demo-final.mp4, 99.48 seconds, 1440 × 900 H.264 video, 48 kHz AAC speech. It uses genuine inspected browser footage, clear on-screen captions and locally synthesized English narration. The corresponding timed script is docs/demo-narration.json and subtitle file is docs/demo-final.srt. The three-minute limit is met. The 99.48-second video has been published unlisted and its title/channel checked anonymously. The following 165-second plan remains available for an extended recording; the final file follows the timestamps in its subtitle track.
 
 | Time | Actual screen action | Spoken narration and caption |

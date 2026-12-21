@@ -17,7 +17,16 @@ const requestKey=()=>crypto.randomUUID();
 async function api<T=Record<string,unknown>>(path:string,body?:object){await fetch('/api/session',{cache:'no-store'});const response=await fetch('/api'+path,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:undefined,body:body?JSON.stringify(body):undefined,cache:'no-store'});const data=await response.json() as T & {error?:string};if(!response.ok)throw Error(data.error||'Could not complete this action.');return data}
 function go(path:string){history.pushState(null,'',path);window.dispatchEvent(new PopStateEvent('popstate'));window.scrollTo(0,0)}
 function Link({to,children,className=''}:{to:string;children:React.ReactNode;className?:string}){return <a className={className} href={to} onClick={e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();go(to)}}}>{children}</a>}
-function Brand(){return <Link to="/" className="brand"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="M2 10h5l3-8 8 8 9-8 3 8h8v23H2zM3 11l17 13 17-13M3 32l12-12m22 12-12-12" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/></svg><span><strong>PawMatch</strong><small>THE BIRTHDAY POST</small></span></Link>}
+function PetIcon({kind}:{kind:'cat'|'dog'|'paw'|'photo'|'mail'}) {
+  return <svg className="pet-icon" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+    {kind==='cat'&&<><path d="M6 14V5l7 5h6l7-5v9c2 3 2 6 0 9-5 5-15 5-20 0-2-3-2-6 0-9Z"/><path d="M11 17h.1m9.9 0h.1M14 21l2 1 2-1M3 19l7 1m-7 4 7-2m19-3-7 1m7 4-7-2"/></>}
+    {kind==='dog'&&<><path d="M9 8C4 6 2 12 3 18l5 1m15-11c5-2 7 4 6 10l-5 1M9 9q7-5 14 0v11c0 5-3 8-7 8s-7-3-7-8Z"/><path d="M12 15h.1m8 0h.1M14 19h4l-2 2v3m-3-1q3 3 6 0"/></>}
+    {kind==='paw'&&<g fill="currentColor" stroke="none"><ellipse cx="7" cy="12" rx="3.6" ry="4.8" transform="rotate(-24 7 12)"/><ellipse cx="14" cy="7" rx="3.4" ry="4.8"/><ellipse cx="23" cy="9" rx="3.5" ry="4.8" transform="rotate(19 23 9)"/><ellipse cx="27" cy="16" rx="3" ry="4" transform="rotate(27 27 16)"/><path d="M16 15c-3 0-5 4-8 6-7 6 2 10 8 6 6 4 15 0 8-6-3-2-5-6-8-6Z"/></g>}
+    {kind==='photo'&&<><rect x="4" y="8" width="24" height="19" rx="4"/><circle cx="16" cy="17" r="5"/><path d="M10 8l2-4h8l2 4m2 5h.1"/></>}
+    {kind==='mail'&&<><rect x="3" y="7" width="26" height="20" rx="4"/><path d="m4 10 12 9 12-9M4 25l8-8m16 8-8-8"/><path d="M16 17c-7-4-4-8 0-5 4-3 7 1 0 5Z" fill="currentColor" stroke="none"/></>}
+  </svg>;
+}
+function Brand(){return <Link to="/" className="brand"><span className="brand-mark"><PetIcon kind="cat"/></span><span><strong>PawMatch</strong><small>THE BIRTHDAY POST</small></span></Link>}
 function Header({creating=false}:{creating?:boolean}) {
   return <header className="site-header">
     <div className="container header-inner">
@@ -51,7 +60,7 @@ function Postcard({card,hero=false,animate=false}:{card:Card;hero?:boolean;anima
       <div className="portrait-caption"><span>{card.pet.name}</span><small>{card.pet.shelter} · Illustrative portrait</small></div>
     </div>
     <div className="postcard-writing">
-      <div className="postmark" aria-hidden="true"><span>THE BIRTHDAY POST</span><span className="postmark-lines">━━━━<br/>━━━━</span></div>
+      <div className="postmark" aria-hidden="true"><span><PetIcon kind="paw"/> BIRTHDAY POST</span><span className="postmark-lines">━━━━<br/>━━━━</span></div>
       <div className="postcard-top">
         <p className="edition">{card.occasion==='birthday'?'BIRTHDAY POSTCARD':'ADOPTION DAY POSTCARD'}</p>
         <h2>{cardTitle(card)}</h2>
@@ -71,19 +80,20 @@ const howSteps=[
   {title:'Share & collect stamps',text:'Copy your invitation, collect friends’ simulated gifts and save your postcard.'}
 ];
 function HowSteps() {
-  return <ol className="how-steps">{howSteps.map((step,i)=><li key={step.title}><span className="how-number">{i+1}</span><div><h3>{step.title}</h3><p>{step.text}</p></div></li>)}</ol>;
+  const icons=['photo','cat','mail'] as const;
+  return <ol className="how-steps">{howSteps.map((step,i)=><li key={step.title}><span className="how-number"><PetIcon kind={icons[i]}/><span>{i+1}</span></span><div><h3>{step.title}</h3><p>{step.text}</p></div></li>)}</ol>;
 }
 function Home() {
   return <main className="container home">
     <section className="hero">
       <div className="intro">
-        <h1>Celebrate your pet.<br/> Help a shelter<span className="period">.</span></h1>
+        <h1>Celebrate your pet.<br/> <span className="headline-accent">Help a shelter<span className="period">.</span></span></h1>
         <p>Make a birthday or adoption-day postcard for your pet. Find a similar-looking shelter animal, then invite friends to add gifts and stamps.</p>
         <div className="hero-actions"><Link className="button primary" to="/create">Make a card <span aria-hidden="true">→</span></Link><Link to="/create?sample=cat" className="button secondary">Try with Milo’s photo</Link></div>
-        <div className="home-reassurance"><span>✓ Free to create</span><span>✓ Your photo stays private</span></div>
+        <div className="home-reassurance"><span><PetIcon kind="paw"/> Free to create</span><span>✓ Your photo stays private</span></div>
       </div>
       <div className="hero-art">
-        <div className="hero-art-header"><span className="example-label">Example postcard</span><span className="example-note">Milo’s birthday</span></div>
+        <div className="hero-art-header"><span className="example-label"><PetIcon kind="mail"/> Example postcard</span><span className="example-note">Milo’s birthday</span></div>
         <Postcard card={example} hero/>
         <div className="example-caption"><span>See how friends’ stamps appear on a card.</span><Link to="/example">View example <span aria-hidden="true">→</span></Link></div>
       </div>
@@ -169,7 +179,7 @@ function Create({auto}:{auto:boolean}) {
           <fieldset><legend>What are you celebrating?</legend><div className="choices segmented">{(['birthday','adoption'] as const).map(v=><button key={v} className={occasion===v?'selected':''} aria-pressed={occasion===v} type="button" onClick={()=>setOccasion(v)}>{v==='birthday'?'Birthday':'Adoption day'}</button>)}</div></fieldset>
           <div className="pet-basics"><label>Pet nickname<input ref={nameInput} value={name} onChange={e=>{setName(e.target.value);setError('')}} placeholder="e.g. Milo" maxLength={96}/></label>
           <label>{occasion==='birthday'?'Age':'Years together'} <span className="optional">(optional)</span><input ref={ageInput} type="number" min="0" max="50" value={age} onChange={e=>setAge(e.target.value)} placeholder="e.g. 4"/></label></div>
-          <fieldset><legend>Your pet is a…</legend><div className="choices segmented">{(['cat','dog'] as const).map(v=><button key={v} type="button" aria-pressed={species===v} className={species===v?'selected':''} onClick={()=>{seq.current++;controller.current?.abort();setBusy(false);setSpecies(v)}}>{v==='cat'?'Cat':'Dog'}</button>)}</div></fieldset>
+          <fieldset><legend>Your pet is a…</legend><div className="choices segmented species-choices">{(['cat','dog'] as const).map(v=><button key={v} type="button" aria-pressed={species===v} className={species===v?'selected':''} onClick={()=>{seq.current++;controller.current?.abort();setBusy(false);setSpecies(v)}}><PetIcon kind={v}/>{v==='cat'?'Cat':'Dog'}</button>)}</div></fieldset>
         </section>
         <section className="photo-panel surface" aria-labelledby="photo-heading">
           <div className="photo-heading"><h2 id="photo-heading">Add a photo <span className="optional">(optional)</span></h2><p>Find similar-looking shelter pets. Your photo stays on this device.</p>{!img&&<button className="text-action mobile-skip" type="button" onClick={()=>void find(false)}>Skip photo →</button>}</div>
@@ -183,7 +193,7 @@ function Create({auto}:{auto:boolean}) {
             <button type="button" className="text-action remove-photo" onClick={remove}>Remove photo</button>
           </div>:<>
             <label className="upload-target" htmlFor="photo">
-              <span className="upload-symbol" aria-hidden="true">↑</span><strong>Upload a photo</strong><small>JPEG, PNG or still WebP · up to 10 MB</small>
+              <span className="upload-symbol" aria-hidden="true"><PetIcon kind="photo"/></span><strong>Upload a photo</strong><small>JPEG, PNG or still WebP · up to 10 MB</small>
               <input className="sr-only" id="photo" type="file" accept="image/jpeg,image/png,image/webp" onChange={e=>void setPhoto(e.target.files?.[0])}/>
             </label>
             <p className="sample-heading">Or try a sample</p>
